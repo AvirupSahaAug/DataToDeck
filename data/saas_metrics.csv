@@ -1,0 +1,1201 @@
+customer_id,plan_tier,industry,region,tenure_months,monthly_recurring_revenue,monthly_active_users,support_tickets_30d,nps_score,is_churned
+CUST-1000,Starter,SaaS & DevTools,LATAM,24,49,18,2,8,0
+CUST-1001,Enterprise,EdTech,EMEA,15,999,593,5,10,0
+CUST-1002,Professional,SaaS & DevTools,North America,22,199,116,4,4,0
+CUST-1003,Professional,E-Commerce,EMEA,30,199,44,2,7,0
+CUST-1004,Starter,FinTech,EMEA,4,49,10,5,8,0
+CUST-1005,Starter,Logistics,LATAM,13,49,3,3,4,1
+CUST-1006,Starter,E-Commerce,LATAM,23,49,17,1,5,0
+CUST-1007,Enterprise,E-Commerce,LATAM,8,999,532,6,5,0
+CUST-1008,Professional,HealthTech,North America,18,199,44,1,8,0
+CUST-1009,Professional,HealthTech,APAC,12,199,66,0,7,0
+CUST-1010,Starter,HealthTech,LATAM,31,49,22,4,7,1
+CUST-1011,Enterprise,Logistics,LATAM,14,999,336,3,9,0
+CUST-1012,Enterprise,HealthTech,North America,34,999,670,5,8,0
+CUST-1013,Starter,SaaS & DevTools,LATAM,18,49,23,2,4,0
+CUST-1014,Starter,EdTech,North America,34,49,16,0,3,0
+CUST-1015,Starter,FinTech,EMEA,11,49,2,1,7,0
+CUST-1016,Starter,E-Commerce,LATAM,12,49,22,1,7,0
+CUST-1017,Professional,SaaS & DevTools,LATAM,15,199,36,2,7,0
+CUST-1018,Starter,FinTech,EMEA,31,49,15,2,7,0
+CUST-1019,Starter,SaaS & DevTools,EMEA,29,49,14,1,4,0
+CUST-1020,Professional,SaaS & DevTools,EMEA,26,199,25,2,8,0
+CUST-1021,Starter,E-Commerce,LATAM,18,49,7,0,7,0
+CUST-1022,Starter,EdTech,APAC,32,49,19,3,7,0
+CUST-1023,Starter,HealthTech,APAC,22,49,16,1,3,1
+CUST-1024,Professional,Logistics,APAC,17,199,119,2,5,0
+CUST-1025,Professional,EdTech,LATAM,23,199,69,1,3,0
+CUST-1026,Starter,Logistics,EMEA,24,49,15,1,7,1
+CUST-1027,Professional,E-Commerce,LATAM,8,199,109,3,3,0
+CUST-1028,Professional,E-Commerce,EMEA,6,199,64,1,2,0
+CUST-1029,Starter,E-Commerce,LATAM,5,49,17,2,5,0
+CUST-1030,Professional,FinTech,LATAM,29,199,79,3,7,0
+CUST-1031,Starter,Logistics,EMEA,28,49,11,2,6,0
+CUST-1032,Starter,EdTech,APAC,11,49,21,0,7,0
+CUST-1033,Enterprise,EdTech,EMEA,1,999,500,7,9,0
+CUST-1034,Enterprise,SaaS & DevTools,North America,19,999,614,5,7,0
+CUST-1035,Enterprise,SaaS & DevTools,North America,9,999,380,5,2,0
+CUST-1036,Starter,SaaS & DevTools,EMEA,27,49,24,1,6,1
+CUST-1037,Starter,E-Commerce,LATAM,34,49,12,0,5,0
+CUST-1038,Professional,EdTech,North America,4,199,145,3,7,0
+CUST-1039,Starter,Logistics,North America,18,49,22,3,5,1
+CUST-1040,Starter,E-Commerce,LATAM,15,49,11,3,8,0
+CUST-1041,Professional,FinTech,LATAM,13,199,26,2,4,1
+CUST-1042,Starter,SaaS & DevTools,APAC,19,49,14,2,8,0
+CUST-1043,Enterprise,E-Commerce,LATAM,6,999,729,5,6,0
+CUST-1044,Starter,E-Commerce,EMEA,12,49,6,3,5,1
+CUST-1045,Professional,FinTech,EMEA,17,199,74,1,5,1
+CUST-1046,Starter,HealthTech,APAC,23,49,5,1,7,0
+CUST-1047,Professional,EdTech,North America,26,199,38,3,6,0
+CUST-1048,Professional,Logistics,North America,29,199,130,2,8,0
+CUST-1049,Starter,HealthTech,LATAM,33,49,10,1,4,1
+CUST-1050,Enterprise,SaaS & DevTools,EMEA,27,999,737,2,8,0
+CUST-1051,Professional,E-Commerce,North America,25,199,147,6,1,0
+CUST-1052,Enterprise,FinTech,APAC,10,999,243,3,9,0
+CUST-1053,Enterprise,FinTech,APAC,23,999,324,7,10,0
+CUST-1054,Professional,EdTech,EMEA,21,199,69,5,8,0
+CUST-1055,Enterprise,HealthTech,APAC,21,999,777,2,10,0
+CUST-1056,Starter,EdTech,APAC,13,49,2,2,9,1
+CUST-1057,Starter,E-Commerce,EMEA,33,49,10,1,7,0
+CUST-1058,Starter,EdTech,LATAM,24,49,13,1,4,0
+CUST-1059,Starter,Logistics,LATAM,11,49,23,1,10,0
+CUST-1060,Starter,FinTech,APAC,17,49,16,3,3,0
+CUST-1061,Starter,FinTech,LATAM,4,49,13,0,9,0
+CUST-1062,Enterprise,SaaS & DevTools,LATAM,25,999,784,9,6,0
+CUST-1063,Starter,SaaS & DevTools,APAC,30,49,9,0,5,0
+CUST-1064,Starter,E-Commerce,LATAM,9,49,15,2,3,1
+CUST-1065,Professional,Logistics,APAC,21,199,63,5,8,0
+CUST-1066,Starter,HealthTech,North America,20,49,15,0,4,1
+CUST-1067,Enterprise,EdTech,EMEA,19,999,350,10,6,1
+CUST-1068,Starter,E-Commerce,EMEA,19,49,8,3,5,1
+CUST-1069,Enterprise,SaaS & DevTools,LATAM,12,999,425,7,10,0
+CUST-1070,Professional,EdTech,LATAM,17,199,38,3,6,0
+CUST-1071,Starter,SaaS & DevTools,LATAM,28,49,23,1,3,0
+CUST-1072,Starter,EdTech,EMEA,35,49,17,1,8,0
+CUST-1073,Enterprise,HealthTech,North America,18,999,650,3,6,0
+CUST-1074,Professional,E-Commerce,North America,14,199,30,0,10,0
+CUST-1075,Professional,EdTech,EMEA,35,199,132,6,6,0
+CUST-1076,Professional,Logistics,North America,7,199,121,3,6,0
+CUST-1077,Starter,FinTech,EMEA,13,49,23,2,6,0
+CUST-1078,Starter,Logistics,North America,18,49,8,1,7,0
+CUST-1079,Starter,Logistics,APAC,13,49,23,1,5,1
+CUST-1080,Enterprise,FinTech,APAC,31,999,646,7,10,0
+CUST-1081,Professional,Logistics,EMEA,2,199,83,5,4,0
+CUST-1082,Starter,EdTech,North America,16,49,19,1,6,0
+CUST-1083,Starter,EdTech,LATAM,9,49,18,2,5,1
+CUST-1084,Starter,EdTech,North America,9,49,19,2,7,1
+CUST-1085,Starter,FinTech,APAC,11,49,15,0,9,0
+CUST-1086,Professional,Logistics,APAC,22,199,35,5,7,0
+CUST-1087,Professional,FinTech,North America,33,199,41,6,1,0
+CUST-1088,Enterprise,EdTech,North America,23,999,698,7,9,0
+CUST-1089,Professional,Logistics,LATAM,34,199,95,2,9,0
+CUST-1090,Starter,Logistics,LATAM,9,49,21,0,6,0
+CUST-1091,Professional,SaaS & DevTools,North America,24,199,127,0,4,0
+CUST-1092,Professional,SaaS & DevTools,North America,8,199,87,2,6,0
+CUST-1093,Professional,HealthTech,North America,7,199,104,4,8,0
+CUST-1094,Professional,E-Commerce,North America,18,199,28,0,7,0
+CUST-1095,Professional,SaaS & DevTools,EMEA,3,199,72,3,7,0
+CUST-1096,Professional,FinTech,North America,28,199,130,2,3,0
+CUST-1097,Starter,SaaS & DevTools,LATAM,6,49,20,2,9,0
+CUST-1098,Starter,HealthTech,APAC,21,49,20,0,7,0
+CUST-1099,Starter,Logistics,EMEA,28,49,17,0,5,1
+CUST-1100,Starter,HealthTech,North America,1,49,22,0,7,0
+CUST-1101,Professional,Logistics,APAC,21,199,20,3,4,0
+CUST-1102,Starter,Logistics,EMEA,35,49,18,3,7,0
+CUST-1103,Professional,E-Commerce,APAC,13,199,44,2,6,0
+CUST-1104,Enterprise,SaaS & DevTools,North America,10,999,543,3,10,0
+CUST-1105,Starter,FinTech,North America,10,49,5,0,4,1
+CUST-1106,Starter,FinTech,LATAM,13,49,4,3,4,1
+CUST-1107,Professional,EdTech,North America,24,199,101,5,6,0
+CUST-1108,Starter,Logistics,North America,2,49,24,2,7,1
+CUST-1109,Starter,FinTech,EMEA,22,49,10,3,7,0
+CUST-1110,Starter,E-Commerce,LATAM,17,49,13,2,7,0
+CUST-1111,Starter,Logistics,EMEA,14,49,18,4,7,0
+CUST-1112,Enterprise,E-Commerce,APAC,10,999,409,4,9,0
+CUST-1113,Enterprise,FinTech,North America,35,999,184,7,10,0
+CUST-1114,Professional,FinTech,APAC,25,199,76,2,6,1
+CUST-1115,Enterprise,EdTech,EMEA,3,999,446,7,4,1
+CUST-1116,Enterprise,FinTech,North America,17,999,728,3,9,0
+CUST-1117,Starter,Logistics,North America,12,49,7,0,6,0
+CUST-1118,Enterprise,Logistics,EMEA,24,999,267,3,6,0
+CUST-1119,Professional,Logistics,EMEA,29,199,54,2,9,0
+CUST-1120,Enterprise,EdTech,EMEA,25,999,590,7,7,0
+CUST-1121,Enterprise,EdTech,EMEA,26,999,501,5,7,0
+CUST-1122,Starter,FinTech,EMEA,1,49,11,3,9,0
+CUST-1123,Starter,HealthTech,North America,20,49,9,3,3,1
+CUST-1124,Starter,HealthTech,EMEA,28,49,21,5,5,1
+CUST-1125,Starter,EdTech,North America,16,49,4,0,8,0
+CUST-1126,Enterprise,FinTech,North America,17,999,620,1,7,0
+CUST-1127,Enterprise,HealthTech,EMEA,28,999,607,9,5,0
+CUST-1128,Starter,FinTech,EMEA,12,49,19,1,10,0
+CUST-1129,Professional,FinTech,LATAM,27,199,118,3,4,0
+CUST-1130,Starter,FinTech,North America,30,49,20,5,5,0
+CUST-1131,Starter,SaaS & DevTools,EMEA,34,49,5,1,7,1
+CUST-1132,Starter,Logistics,EMEA,6,49,16,1,7,0
+CUST-1133,Starter,FinTech,EMEA,7,49,18,2,5,0
+CUST-1134,Enterprise,SaaS & DevTools,LATAM,32,999,617,8,8,1
+CUST-1135,Starter,EdTech,LATAM,32,49,17,1,7,0
+CUST-1136,Professional,HealthTech,APAC,25,199,91,6,9,0
+CUST-1137,Professional,Logistics,North America,33,199,123,3,9,0
+CUST-1138,Starter,HealthTech,APAC,7,49,12,2,3,0
+CUST-1139,Enterprise,Logistics,EMEA,12,999,531,10,9,0
+CUST-1140,Enterprise,HealthTech,LATAM,16,999,597,5,7,0
+CUST-1141,Starter,Logistics,LATAM,16,49,21,2,7,0
+CUST-1142,Professional,HealthTech,APAC,13,199,140,1,5,1
+CUST-1143,Starter,HealthTech,LATAM,7,49,7,0,6,0
+CUST-1144,Starter,HealthTech,EMEA,9,49,3,0,8,0
+CUST-1145,Starter,HealthTech,LATAM,32,49,22,4,10,1
+CUST-1146,Professional,EdTech,APAC,11,199,99,3,8,0
+CUST-1147,Professional,FinTech,EMEA,8,199,124,3,6,0
+CUST-1148,Starter,E-Commerce,APAC,33,49,23,2,7,0
+CUST-1149,Starter,SaaS & DevTools,LATAM,23,49,5,1,7,0
+CUST-1150,Enterprise,E-Commerce,APAC,25,999,643,6,9,1
+CUST-1151,Starter,E-Commerce,APAC,8,49,23,1,4,0
+CUST-1152,Starter,Logistics,North America,22,49,11,3,5,0
+CUST-1153,Professional,FinTech,LATAM,4,199,125,4,7,0
+CUST-1154,Enterprise,Logistics,LATAM,3,999,573,1,5,0
+CUST-1155,Starter,FinTech,APAC,29,49,21,1,5,1
+CUST-1156,Professional,FinTech,North America,29,199,132,1,7,0
+CUST-1157,Professional,HealthTech,LATAM,34,199,118,6,4,1
+CUST-1158,Starter,EdTech,EMEA,34,49,19,1,5,0
+CUST-1159,Professional,HealthTech,APAC,28,199,41,3,6,0
+CUST-1160,Starter,EdTech,LATAM,13,49,2,2,6,0
+CUST-1161,Professional,Logistics,EMEA,15,199,45,6,7,0
+CUST-1162,Professional,EdTech,LATAM,23,199,98,6,9,0
+CUST-1163,Professional,Logistics,EMEA,26,199,124,3,6,0
+CUST-1164,Starter,E-Commerce,APAC,4,49,14,0,8,0
+CUST-1165,Enterprise,E-Commerce,LATAM,26,999,318,7,10,0
+CUST-1166,Starter,EdTech,LATAM,9,49,24,2,8,0
+CUST-1167,Starter,EdTech,North America,5,49,12,0,8,0
+CUST-1168,Starter,Logistics,APAC,32,49,15,4,3,0
+CUST-1169,Professional,HealthTech,EMEA,20,199,134,2,7,0
+CUST-1170,Professional,Logistics,LATAM,11,199,60,4,2,0
+CUST-1171,Starter,HealthTech,LATAM,15,49,14,2,5,0
+CUST-1172,Professional,E-Commerce,EMEA,32,199,93,2,7,0
+CUST-1173,Starter,FinTech,APAC,28,49,2,0,4,0
+CUST-1174,Professional,EdTech,North America,22,199,149,3,7,0
+CUST-1175,Starter,HealthTech,North America,17,49,12,1,5,1
+CUST-1176,Professional,Logistics,LATAM,26,199,93,2,6,0
+CUST-1177,Starter,E-Commerce,EMEA,7,49,18,0,8,1
+CUST-1178,Enterprise,HealthTech,LATAM,26,999,503,5,10,0
+CUST-1179,Starter,Logistics,EMEA,25,49,18,1,6,0
+CUST-1180,Starter,EdTech,North America,10,49,11,1,3,0
+CUST-1181,Starter,EdTech,APAC,19,49,18,4,5,0
+CUST-1182,Enterprise,SaaS & DevTools,EMEA,11,999,507,5,6,0
+CUST-1183,Enterprise,FinTech,North America,13,999,435,5,10,0
+CUST-1184,Starter,SaaS & DevTools,LATAM,8,49,4,4,7,0
+CUST-1185,Professional,E-Commerce,EMEA,4,199,145,2,8,1
+CUST-1186,Enterprise,HealthTech,APAC,31,999,677,3,8,0
+CUST-1187,Professional,E-Commerce,LATAM,28,199,65,6,5,1
+CUST-1188,Professional,Logistics,LATAM,11,199,119,1,7,0
+CUST-1189,Starter,EdTech,North America,1,49,8,2,9,0
+CUST-1190,Starter,SaaS & DevTools,EMEA,24,49,6,2,4,0
+CUST-1191,Enterprise,SaaS & DevTools,LATAM,31,999,392,4,7,0
+CUST-1192,Enterprise,SaaS & DevTools,APAC,26,999,521,8,6,0
+CUST-1193,Professional,E-Commerce,EMEA,5,199,134,1,7,0
+CUST-1194,Starter,EdTech,APAC,20,49,3,3,7,0
+CUST-1195,Starter,HealthTech,LATAM,11,49,9,1,7,1
+CUST-1196,Professional,Logistics,APAC,33,199,92,2,8,0
+CUST-1197,Enterprise,HealthTech,North America,27,999,576,6,9,0
+CUST-1198,Enterprise,E-Commerce,APAC,34,999,234,6,8,1
+CUST-1199,Professional,Logistics,EMEA,15,199,70,2,5,0
+CUST-1200,Professional,SaaS & DevTools,APAC,32,199,145,5,6,0
+CUST-1201,Starter,FinTech,APAC,21,49,11,0,5,0
+CUST-1202,Starter,E-Commerce,North America,5,49,12,2,9,0
+CUST-1203,Enterprise,E-Commerce,APAC,6,999,388,4,6,0
+CUST-1204,Professional,EdTech,APAC,22,199,129,3,7,0
+CUST-1205,Starter,HealthTech,LATAM,18,49,14,1,9,0
+CUST-1206,Starter,E-Commerce,LATAM,14,49,6,1,5,1
+CUST-1207,Professional,E-Commerce,EMEA,10,199,53,1,5,0
+CUST-1208,Starter,SaaS & DevTools,LATAM,13,49,6,0,6,0
+CUST-1209,Starter,SaaS & DevTools,LATAM,31,49,9,2,6,1
+CUST-1210,Professional,Logistics,LATAM,30,199,101,2,7,0
+CUST-1211,Professional,FinTech,LATAM,3,199,35,0,7,0
+CUST-1212,Professional,EdTech,North America,30,199,92,5,5,0
+CUST-1213,Starter,FinTech,LATAM,6,49,9,1,5,0
+CUST-1214,Professional,Logistics,North America,29,199,104,5,6,0
+CUST-1215,Starter,SaaS & DevTools,North America,8,49,14,0,3,1
+CUST-1216,Starter,HealthTech,LATAM,33,49,5,2,1,0
+CUST-1217,Professional,SaaS & DevTools,APAC,17,199,47,5,7,0
+CUST-1218,Professional,EdTech,North America,11,199,61,3,5,1
+CUST-1219,Enterprise,SaaS & DevTools,APAC,13,999,621,11,4,1
+CUST-1220,Professional,EdTech,APAC,11,199,124,2,5,0
+CUST-1221,Professional,EdTech,LATAM,31,199,135,2,5,0
+CUST-1222,Starter,EdTech,EMEA,28,49,17,4,9,1
+CUST-1223,Starter,Logistics,LATAM,6,49,10,1,5,0
+CUST-1224,Starter,EdTech,EMEA,16,49,9,1,7,0
+CUST-1225,Starter,EdTech,EMEA,4,49,3,2,6,0
+CUST-1226,Enterprise,HealthTech,LATAM,35,999,560,8,8,0
+CUST-1227,Starter,FinTech,LATAM,26,49,13,0,5,0
+CUST-1228,Enterprise,E-Commerce,EMEA,12,999,183,6,7,0
+CUST-1229,Professional,FinTech,LATAM,11,199,71,2,6,0
+CUST-1230,Professional,EdTech,EMEA,25,199,53,1,3,1
+CUST-1231,Professional,HealthTech,APAC,18,199,141,3,5,1
+CUST-1232,Professional,SaaS & DevTools,LATAM,19,199,111,3,6,0
+CUST-1233,Professional,HealthTech,APAC,23,199,82,2,4,0
+CUST-1234,Starter,EdTech,North America,18,49,12,2,9,0
+CUST-1235,Professional,HealthTech,APAC,26,199,75,1,3,0
+CUST-1236,Starter,HealthTech,APAC,6,49,6,0,3,1
+CUST-1237,Starter,EdTech,EMEA,4,49,2,1,8,0
+CUST-1238,Professional,Logistics,APAC,29,199,59,2,5,1
+CUST-1239,Starter,HealthTech,LATAM,34,49,22,2,4,1
+CUST-1240,Enterprise,E-Commerce,EMEA,17,999,596,4,7,0
+CUST-1241,Enterprise,E-Commerce,North America,16,999,674,7,8,1
+CUST-1242,Enterprise,HealthTech,LATAM,2,999,769,9,7,0
+CUST-1243,Starter,Logistics,North America,34,49,10,3,4,1
+CUST-1244,Starter,SaaS & DevTools,APAC,8,49,13,1,5,1
+CUST-1245,Enterprise,EdTech,LATAM,13,999,195,10,9,0
+CUST-1246,Starter,E-Commerce,LATAM,8,49,19,0,8,0
+CUST-1247,Enterprise,SaaS & DevTools,North America,30,999,299,10,4,0
+CUST-1248,Enterprise,HealthTech,LATAM,32,999,777,4,8,1
+CUST-1249,Enterprise,SaaS & DevTools,LATAM,30,999,479,9,8,0
+CUST-1250,Starter,FinTech,LATAM,1,49,7,2,10,0
+CUST-1251,Starter,E-Commerce,APAC,17,49,6,1,5,1
+CUST-1252,Enterprise,HealthTech,North America,20,999,173,3,9,0
+CUST-1253,Starter,EdTech,LATAM,24,49,18,1,6,0
+CUST-1254,Starter,Logistics,EMEA,22,49,10,0,4,0
+CUST-1255,Professional,HealthTech,EMEA,29,199,22,3,3,1
+CUST-1256,Enterprise,EdTech,EMEA,22,999,572,7,7,0
+CUST-1257,Professional,Logistics,EMEA,9,199,41,3,6,0
+CUST-1258,Professional,Logistics,APAC,10,199,103,1,7,0
+CUST-1259,Starter,HealthTech,LATAM,28,49,11,0,5,0
+CUST-1260,Professional,SaaS & DevTools,North America,28,199,99,1,7,0
+CUST-1261,Enterprise,SaaS & DevTools,LATAM,21,999,216,4,4,0
+CUST-1262,Starter,Logistics,APAC,24,49,3,1,6,0
+CUST-1263,Professional,SaaS & DevTools,EMEA,2,199,58,4,7,0
+CUST-1264,Enterprise,FinTech,APAC,8,999,313,5,6,0
+CUST-1265,Professional,Logistics,LATAM,27,199,137,1,8,0
+CUST-1266,Professional,Logistics,North America,22,199,98,3,7,0
+CUST-1267,Professional,EdTech,APAC,27,199,78,3,9,0
+CUST-1268,Starter,SaaS & DevTools,North America,29,49,14,0,5,1
+CUST-1269,Starter,Logistics,APAC,3,49,7,3,6,0
+CUST-1270,Enterprise,FinTech,North America,13,999,246,8,10,0
+CUST-1271,Enterprise,EdTech,North America,10,999,201,6,9,0
+CUST-1272,Enterprise,HealthTech,EMEA,9,999,380,4,10,0
+CUST-1273,Enterprise,Logistics,North America,27,999,287,12,8,1
+CUST-1274,Professional,FinTech,EMEA,34,199,24,2,9,0
+CUST-1275,Professional,E-Commerce,LATAM,1,199,139,6,7,0
+CUST-1276,Professional,FinTech,LATAM,32,199,27,3,6,0
+CUST-1277,Professional,FinTech,EMEA,25,199,27,4,7,0
+CUST-1278,Professional,EdTech,EMEA,29,199,48,3,6,0
+CUST-1279,Professional,HealthTech,APAC,7,199,121,0,8,0
+CUST-1280,Enterprise,E-Commerce,APAC,3,999,113,12,5,0
+CUST-1281,Starter,SaaS & DevTools,APAC,20,49,2,0,9,0
+CUST-1282,Starter,SaaS & DevTools,LATAM,20,49,23,1,9,1
+CUST-1283,Starter,FinTech,APAC,30,49,19,1,5,0
+CUST-1284,Professional,EdTech,North America,35,199,122,2,6,0
+CUST-1285,Starter,EdTech,North America,35,49,10,0,6,0
+CUST-1286,Professional,SaaS & DevTools,APAC,27,199,94,2,6,0
+CUST-1287,Professional,E-Commerce,North America,26,199,43,3,6,0
+CUST-1288,Starter,HealthTech,LATAM,14,49,17,1,6,0
+CUST-1289,Professional,E-Commerce,North America,17,199,88,3,9,0
+CUST-1290,Starter,Logistics,LATAM,18,49,24,2,6,0
+CUST-1291,Starter,Logistics,EMEA,29,49,3,1,7,0
+CUST-1292,Enterprise,HealthTech,EMEA,20,999,597,4,6,0
+CUST-1293,Starter,SaaS & DevTools,EMEA,27,49,17,2,9,1
+CUST-1294,Starter,HealthTech,EMEA,18,49,12,3,5,1
+CUST-1295,Professional,EdTech,North America,4,199,41,2,6,1
+CUST-1296,Professional,Logistics,APAC,1,199,48,0,8,0
+CUST-1297,Starter,FinTech,North America,1,49,10,1,6,1
+CUST-1298,Professional,FinTech,LATAM,26,199,78,2,6,0
+CUST-1299,Starter,SaaS & DevTools,North America,20,49,6,2,8,0
+CUST-1300,Starter,EdTech,North America,23,49,13,2,7,0
+CUST-1301,Professional,E-Commerce,LATAM,10,199,119,2,8,0
+CUST-1302,Professional,EdTech,EMEA,11,199,139,4,8,0
+CUST-1303,Professional,FinTech,EMEA,5,199,131,3,7,0
+CUST-1304,Professional,FinTech,EMEA,1,199,56,2,7,0
+CUST-1305,Enterprise,Logistics,APAC,17,999,213,6,7,0
+CUST-1306,Professional,EdTech,LATAM,22,199,63,1,9,0
+CUST-1307,Starter,EdTech,LATAM,34,49,19,1,8,1
+CUST-1308,Professional,FinTech,North America,29,199,93,2,5,0
+CUST-1309,Starter,E-Commerce,APAC,4,49,24,1,7,0
+CUST-1310,Starter,SaaS & DevTools,EMEA,5,49,22,1,5,0
+CUST-1311,Starter,SaaS & DevTools,APAC,11,49,19,0,8,1
+CUST-1312,Starter,EdTech,LATAM,21,49,15,1,2,1
+CUST-1313,Enterprise,SaaS & DevTools,LATAM,35,999,641,8,6,1
+CUST-1314,Enterprise,FinTech,North America,12,999,125,7,7,1
+CUST-1315,Professional,FinTech,North America,26,199,91,4,7,0
+CUST-1316,Starter,EdTech,LATAM,19,49,2,1,6,0
+CUST-1317,Starter,EdTech,EMEA,7,49,14,3,7,0
+CUST-1318,Starter,Logistics,EMEA,7,49,15,1,10,0
+CUST-1319,Starter,EdTech,APAC,26,49,18,1,8,0
+CUST-1320,Professional,E-Commerce,LATAM,5,199,25,5,6,0
+CUST-1321,Professional,SaaS & DevTools,LATAM,21,199,28,3,8,0
+CUST-1322,Professional,EdTech,EMEA,14,199,139,5,6,0
+CUST-1323,Starter,HealthTech,EMEA,4,49,19,0,3,0
+CUST-1324,Enterprise,Logistics,LATAM,23,999,392,6,6,0
+CUST-1325,Professional,HealthTech,North America,20,199,62,1,3,0
+CUST-1326,Professional,FinTech,LATAM,15,199,21,6,8,0
+CUST-1327,Professional,SaaS & DevTools,LATAM,29,199,84,6,7,1
+CUST-1328,Starter,EdTech,EMEA,8,49,21,0,5,0
+CUST-1329,Starter,HealthTech,EMEA,19,49,24,3,8,1
+CUST-1330,Starter,SaaS & DevTools,North America,28,49,2,1,7,0
+CUST-1331,Professional,FinTech,North America,27,199,140,0,7,0
+CUST-1332,Starter,E-Commerce,APAC,4,49,4,0,3,0
+CUST-1333,Starter,Logistics,LATAM,15,49,22,2,9,0
+CUST-1334,Starter,SaaS & DevTools,EMEA,35,49,3,1,8,0
+CUST-1335,Starter,SaaS & DevTools,North America,1,49,6,2,5,0
+CUST-1336,Enterprise,E-Commerce,APAC,3,999,431,4,9,0
+CUST-1337,Professional,SaaS & DevTools,APAC,24,199,123,3,7,0
+CUST-1338,Professional,FinTech,EMEA,27,199,95,1,6,0
+CUST-1339,Starter,FinTech,EMEA,34,49,9,1,7,0
+CUST-1340,Professional,E-Commerce,APAC,29,199,34,2,8,0
+CUST-1341,Professional,Logistics,North America,24,199,26,1,7,0
+CUST-1342,Starter,EdTech,APAC,24,49,4,0,9,1
+CUST-1343,Starter,HealthTech,LATAM,4,49,18,0,8,0
+CUST-1344,Starter,EdTech,LATAM,3,49,24,3,6,0
+CUST-1345,Professional,SaaS & DevTools,EMEA,34,199,52,4,9,0
+CUST-1346,Professional,HealthTech,North America,23,199,139,2,5,0
+CUST-1347,Starter,E-Commerce,North America,23,49,18,0,5,1
+CUST-1348,Starter,E-Commerce,LATAM,5,49,17,1,8,0
+CUST-1349,Professional,Logistics,APAC,31,199,36,2,6,0
+CUST-1350,Professional,HealthTech,EMEA,6,199,111,3,7,0
+CUST-1351,Enterprise,FinTech,APAC,10,999,562,7,8,0
+CUST-1352,Professional,HealthTech,APAC,7,199,43,5,9,0
+CUST-1353,Starter,SaaS & DevTools,APAC,21,49,21,2,9,1
+CUST-1354,Starter,FinTech,North America,20,49,12,4,6,0
+CUST-1355,Professional,E-Commerce,LATAM,3,199,48,1,5,1
+CUST-1356,Starter,HealthTech,North America,22,49,16,2,7,0
+CUST-1357,Professional,EdTech,LATAM,4,199,142,3,9,1
+CUST-1358,Enterprise,Logistics,EMEA,28,999,582,6,7,0
+CUST-1359,Professional,EdTech,EMEA,12,199,69,2,10,0
+CUST-1360,Starter,Logistics,APAC,5,49,20,2,3,1
+CUST-1361,Professional,SaaS & DevTools,LATAM,13,199,114,3,6,0
+CUST-1362,Professional,EdTech,LATAM,23,199,21,3,4,1
+CUST-1363,Professional,HealthTech,LATAM,30,199,89,1,5,1
+CUST-1364,Enterprise,HealthTech,APAC,25,999,328,3,6,0
+CUST-1365,Starter,EdTech,APAC,27,49,13,0,7,1
+CUST-1366,Enterprise,HealthTech,EMEA,14,999,479,0,8,0
+CUST-1367,Enterprise,SaaS & DevTools,North America,16,999,215,4,9,0
+CUST-1368,Starter,FinTech,LATAM,22,49,14,1,7,0
+CUST-1369,Starter,SaaS & DevTools,LATAM,21,49,6,2,3,1
+CUST-1370,Starter,Logistics,North America,21,49,15,0,7,0
+CUST-1371,Starter,SaaS & DevTools,LATAM,8,49,6,1,2,1
+CUST-1372,Starter,Logistics,APAC,16,49,21,0,4,1
+CUST-1373,Professional,HealthTech,APAC,31,199,129,3,3,1
+CUST-1374,Starter,FinTech,LATAM,10,49,14,2,4,1
+CUST-1375,Starter,HealthTech,APAC,32,49,9,0,6,0
+CUST-1376,Enterprise,E-Commerce,APAC,34,999,246,6,8,1
+CUST-1377,Starter,HealthTech,LATAM,9,49,9,4,7,0
+CUST-1378,Enterprise,Logistics,EMEA,17,999,335,9,10,0
+CUST-1379,Starter,HealthTech,North America,11,49,11,1,7,0
+CUST-1380,Starter,HealthTech,APAC,32,49,8,3,9,0
+CUST-1381,Professional,FinTech,EMEA,10,199,41,5,9,0
+CUST-1382,Professional,HealthTech,APAC,22,199,59,6,4,0
+CUST-1383,Enterprise,FinTech,APAC,17,999,797,5,6,0
+CUST-1384,Professional,EdTech,North America,4,199,29,4,6,0
+CUST-1385,Enterprise,E-Commerce,APAC,25,999,152,5,8,0
+CUST-1386,Starter,FinTech,North America,21,49,14,5,4,0
+CUST-1387,Starter,Logistics,North America,1,49,8,1,8,0
+CUST-1388,Professional,EdTech,North America,25,199,125,5,10,0
+CUST-1389,Enterprise,FinTech,EMEA,17,999,754,8,9,0
+CUST-1390,Enterprise,FinTech,LATAM,24,999,130,3,10,0
+CUST-1391,Starter,E-Commerce,EMEA,2,49,8,3,9,0
+CUST-1392,Starter,Logistics,LATAM,15,49,9,2,2,0
+CUST-1393,Professional,SaaS & DevTools,LATAM,32,199,125,6,6,1
+CUST-1394,Starter,SaaS & DevTools,North America,6,49,7,2,8,0
+CUST-1395,Enterprise,FinTech,APAC,1,999,684,8,7,0
+CUST-1396,Enterprise,HealthTech,North America,23,999,348,10,6,1
+CUST-1397,Starter,Logistics,APAC,17,49,17,2,7,0
+CUST-1398,Professional,EdTech,LATAM,34,199,97,4,9,0
+CUST-1399,Professional,HealthTech,North America,29,199,132,0,7,0
+CUST-1400,Starter,HealthTech,APAC,9,49,8,0,5,0
+CUST-1401,Enterprise,Logistics,EMEA,13,999,212,5,9,0
+CUST-1402,Professional,FinTech,APAC,6,199,81,9,4,0
+CUST-1403,Enterprise,FinTech,North America,6,999,693,5,8,0
+CUST-1404,Starter,FinTech,EMEA,20,49,18,1,4,1
+CUST-1405,Enterprise,FinTech,APAC,3,999,392,8,9,0
+CUST-1406,Starter,SaaS & DevTools,APAC,17,49,5,4,8,0
+CUST-1407,Starter,FinTech,APAC,12,49,14,1,7,0
+CUST-1408,Enterprise,SaaS & DevTools,APAC,1,999,645,4,7,0
+CUST-1409,Starter,SaaS & DevTools,APAC,17,49,3,1,9,0
+CUST-1410,Starter,FinTech,EMEA,3,49,8,3,8,0
+CUST-1411,Enterprise,E-Commerce,LATAM,26,999,264,9,10,0
+CUST-1412,Enterprise,EdTech,EMEA,15,999,565,3,9,0
+CUST-1413,Professional,HealthTech,EMEA,32,199,21,2,6,0
+CUST-1414,Professional,SaaS & DevTools,EMEA,32,199,137,3,7,0
+CUST-1415,Starter,Logistics,LATAM,4,49,21,2,6,0
+CUST-1416,Starter,Logistics,North America,18,49,3,1,5,0
+CUST-1417,Starter,EdTech,LATAM,19,49,2,1,10,0
+CUST-1418,Professional,Logistics,EMEA,35,199,97,4,6,0
+CUST-1419,Professional,E-Commerce,APAC,14,199,59,4,5,1
+CUST-1420,Professional,Logistics,APAC,33,199,126,4,5,0
+CUST-1421,Professional,HealthTech,EMEA,14,199,41,3,7,0
+CUST-1422,Starter,HealthTech,APAC,34,49,7,1,9,0
+CUST-1423,Professional,SaaS & DevTools,EMEA,4,199,30,5,7,0
+CUST-1424,Starter,FinTech,APAC,24,49,10,2,10,0
+CUST-1425,Professional,E-Commerce,LATAM,29,199,86,1,6,0
+CUST-1426,Starter,SaaS & DevTools,North America,19,49,11,0,6,0
+CUST-1427,Enterprise,E-Commerce,North America,6,999,693,4,9,0
+CUST-1428,Starter,FinTech,LATAM,33,49,11,2,6,0
+CUST-1429,Starter,Logistics,LATAM,19,49,22,2,9,0
+CUST-1430,Starter,Logistics,EMEA,1,49,2,2,7,0
+CUST-1431,Professional,FinTech,EMEA,5,199,45,0,9,0
+CUST-1432,Professional,SaaS & DevTools,EMEA,27,199,84,3,8,0
+CUST-1433,Starter,FinTech,APAC,16,49,11,0,2,0
+CUST-1434,Starter,EdTech,EMEA,6,49,11,2,5,0
+CUST-1435,Professional,HealthTech,LATAM,13,199,71,4,8,0
+CUST-1436,Starter,SaaS & DevTools,North America,35,49,9,1,4,1
+CUST-1437,Enterprise,E-Commerce,APAC,19,999,266,4,7,0
+CUST-1438,Professional,EdTech,EMEA,12,199,56,2,9,1
+CUST-1439,Starter,SaaS & DevTools,APAC,16,49,2,2,7,1
+CUST-1440,Starter,FinTech,APAC,10,49,11,1,8,1
+CUST-1441,Enterprise,FinTech,EMEA,25,999,275,7,8,0
+CUST-1442,Starter,FinTech,APAC,20,49,6,1,5,1
+CUST-1443,Starter,FinTech,North America,31,49,10,0,6,0
+CUST-1444,Enterprise,E-Commerce,LATAM,4,999,108,3,9,0
+CUST-1445,Enterprise,EdTech,LATAM,23,999,113,6,6,0
+CUST-1446,Enterprise,Logistics,North America,2,999,203,1,9,1
+CUST-1447,Professional,HealthTech,APAC,22,199,20,4,3,0
+CUST-1448,Starter,E-Commerce,EMEA,8,49,15,3,3,0
+CUST-1449,Starter,E-Commerce,APAC,7,49,18,2,5,1
+CUST-1450,Professional,Logistics,North America,14,199,117,1,6,0
+CUST-1451,Professional,Logistics,APAC,3,199,50,5,4,1
+CUST-1452,Starter,HealthTech,LATAM,16,49,12,2,7,0
+CUST-1453,Enterprise,HealthTech,APAC,19,999,557,6,9,0
+CUST-1454,Starter,Logistics,North America,18,49,9,1,8,0
+CUST-1455,Professional,FinTech,LATAM,16,199,133,1,7,0
+CUST-1456,Starter,E-Commerce,APAC,8,49,12,2,4,0
+CUST-1457,Professional,SaaS & DevTools,APAC,33,199,97,5,2,0
+CUST-1458,Starter,HealthTech,LATAM,12,49,17,2,3,1
+CUST-1459,Starter,HealthTech,EMEA,11,49,3,1,7,0
+CUST-1460,Starter,Logistics,LATAM,5,49,10,0,3,0
+CUST-1461,Professional,EdTech,EMEA,27,199,60,2,9,0
+CUST-1462,Professional,SaaS & DevTools,North America,12,199,124,0,7,0
+CUST-1463,Professional,SaaS & DevTools,North America,17,199,94,3,5,0
+CUST-1464,Enterprise,HealthTech,LATAM,6,999,780,6,6,0
+CUST-1465,Starter,FinTech,LATAM,33,49,20,4,3,1
+CUST-1466,Starter,EdTech,North America,5,49,15,2,5,1
+CUST-1467,Enterprise,SaaS & DevTools,EMEA,28,999,747,8,6,0
+CUST-1468,Starter,HealthTech,North America,14,49,5,3,6,1
+CUST-1469,Enterprise,SaaS & DevTools,LATAM,5,999,176,5,6,0
+CUST-1470,Starter,EdTech,North America,33,49,17,0,10,1
+CUST-1471,Enterprise,EdTech,LATAM,19,999,752,9,8,0
+CUST-1472,Starter,E-Commerce,LATAM,22,49,12,1,6,0
+CUST-1473,Enterprise,Logistics,North America,5,999,705,5,10,0
+CUST-1474,Professional,Logistics,EMEA,2,199,94,2,7,0
+CUST-1475,Enterprise,HealthTech,APAC,30,999,132,7,6,0
+CUST-1476,Starter,EdTech,North America,4,49,16,2,6,0
+CUST-1477,Professional,E-Commerce,APAC,33,199,29,2,8,0
+CUST-1478,Enterprise,E-Commerce,North America,13,999,724,6,8,0
+CUST-1479,Professional,SaaS & DevTools,APAC,20,199,28,3,4,0
+CUST-1480,Professional,SaaS & DevTools,EMEA,7,199,70,3,6,0
+CUST-1481,Professional,E-Commerce,EMEA,15,199,147,5,7,0
+CUST-1482,Professional,SaaS & DevTools,North America,23,199,82,4,6,0
+CUST-1483,Professional,EdTech,LATAM,14,199,33,3,8,0
+CUST-1484,Professional,FinTech,APAC,23,199,42,4,5,1
+CUST-1485,Enterprise,EdTech,LATAM,19,999,271,7,3,1
+CUST-1486,Starter,E-Commerce,LATAM,29,49,24,1,4,0
+CUST-1487,Starter,E-Commerce,LATAM,20,49,2,2,7,0
+CUST-1488,Enterprise,EdTech,EMEA,29,999,293,4,8,0
+CUST-1489,Enterprise,SaaS & DevTools,North America,24,999,527,9,9,0
+CUST-1490,Professional,SaaS & DevTools,North America,18,199,77,5,5,0
+CUST-1491,Professional,Logistics,EMEA,10,199,95,2,7,0
+CUST-1492,Starter,E-Commerce,EMEA,8,49,14,0,9,0
+CUST-1493,Starter,HealthTech,North America,26,49,2,0,7,0
+CUST-1494,Professional,Logistics,LATAM,29,199,81,4,8,0
+CUST-1495,Starter,SaaS & DevTools,APAC,10,49,21,0,9,0
+CUST-1496,Professional,EdTech,APAC,17,199,34,3,6,0
+CUST-1497,Starter,SaaS & DevTools,APAC,2,49,23,3,7,0
+CUST-1498,Enterprise,EdTech,LATAM,6,999,684,7,4,1
+CUST-1499,Enterprise,Logistics,North America,5,999,112,7,7,0
+CUST-1500,Professional,E-Commerce,EMEA,28,199,36,2,1,0
+CUST-1501,Professional,SaaS & DevTools,North America,5,199,21,4,3,0
+CUST-1502,Starter,EdTech,LATAM,18,49,17,2,6,1
+CUST-1503,Enterprise,E-Commerce,EMEA,26,999,749,6,9,0
+CUST-1504,Professional,HealthTech,LATAM,20,199,42,2,9,0
+CUST-1505,Starter,EdTech,APAC,27,49,21,0,10,0
+CUST-1506,Enterprise,Logistics,APAC,12,999,690,6,7,1
+CUST-1507,Enterprise,HealthTech,LATAM,7,999,714,4,9,0
+CUST-1508,Enterprise,HealthTech,EMEA,3,999,541,7,10,1
+CUST-1509,Professional,FinTech,EMEA,10,199,23,5,3,1
+CUST-1510,Professional,SaaS & DevTools,North America,34,199,130,6,6,1
+CUST-1511,Starter,EdTech,APAC,25,49,21,1,7,0
+CUST-1512,Enterprise,HealthTech,North America,35,999,387,4,8,0
+CUST-1513,Enterprise,FinTech,North America,16,999,137,3,7,0
+CUST-1514,Starter,Logistics,LATAM,2,49,18,3,7,1
+CUST-1515,Starter,E-Commerce,LATAM,24,49,2,0,8,0
+CUST-1516,Starter,EdTech,North America,10,49,18,2,8,0
+CUST-1517,Enterprise,HealthTech,APAC,22,999,672,6,10,0
+CUST-1518,Enterprise,SaaS & DevTools,LATAM,26,999,370,2,6,0
+CUST-1519,Starter,FinTech,North America,27,49,10,1,7,0
+CUST-1520,Professional,HealthTech,North America,29,199,80,4,7,0
+CUST-1521,Starter,SaaS & DevTools,North America,20,49,14,0,5,1
+CUST-1522,Enterprise,HealthTech,North America,27,999,440,3,9,0
+CUST-1523,Enterprise,EdTech,North America,20,999,730,8,8,0
+CUST-1524,Enterprise,EdTech,North America,19,999,435,6,9,0
+CUST-1525,Professional,EdTech,LATAM,20,199,85,4,4,0
+CUST-1526,Starter,Logistics,APAC,35,49,3,1,3,1
+CUST-1527,Starter,Logistics,North America,2,49,4,1,5,0
+CUST-1528,Starter,FinTech,EMEA,30,49,20,1,7,0
+CUST-1529,Enterprise,EdTech,LATAM,34,999,302,3,8,0
+CUST-1530,Enterprise,SaaS & DevTools,LATAM,22,999,787,4,8,0
+CUST-1531,Enterprise,HealthTech,North America,3,999,661,7,9,1
+CUST-1532,Enterprise,E-Commerce,LATAM,6,999,189,7,8,0
+CUST-1533,Professional,SaaS & DevTools,North America,15,199,87,3,5,1
+CUST-1534,Professional,Logistics,APAC,27,199,93,4,6,0
+CUST-1535,Enterprise,Logistics,APAC,10,999,516,9,8,0
+CUST-1536,Enterprise,SaaS & DevTools,LATAM,9,999,312,8,7,0
+CUST-1537,Starter,Logistics,LATAM,33,49,2,2,7,0
+CUST-1538,Professional,EdTech,EMEA,32,199,48,2,10,0
+CUST-1539,Starter,FinTech,LATAM,6,49,11,1,8,1
+CUST-1540,Enterprise,HealthTech,EMEA,2,999,663,7,7,0
+CUST-1541,Professional,FinTech,APAC,29,199,49,2,7,0
+CUST-1542,Starter,HealthTech,APAC,4,49,18,0,8,0
+CUST-1543,Professional,HealthTech,North America,1,199,140,3,10,0
+CUST-1544,Professional,FinTech,APAC,19,199,52,1,8,0
+CUST-1545,Starter,SaaS & DevTools,EMEA,26,49,19,2,6,0
+CUST-1546,Starter,HealthTech,LATAM,25,49,4,2,8,0
+CUST-1547,Professional,FinTech,North America,10,199,149,1,8,0
+CUST-1548,Professional,HealthTech,EMEA,15,199,66,2,7,0
+CUST-1549,Professional,E-Commerce,LATAM,22,199,21,5,7,0
+CUST-1550,Professional,SaaS & DevTools,North America,21,199,103,6,7,0
+CUST-1551,Enterprise,EdTech,APAC,22,999,571,3,5,0
+CUST-1552,Professional,HealthTech,EMEA,34,199,30,2,6,0
+CUST-1553,Professional,E-Commerce,LATAM,30,199,33,3,6,0
+CUST-1554,Enterprise,EdTech,North America,25,999,526,4,8,0
+CUST-1555,Starter,EdTech,North America,28,49,9,0,4,0
+CUST-1556,Starter,HealthTech,APAC,1,49,2,0,7,0
+CUST-1557,Starter,FinTech,LATAM,4,49,19,4,6,0
+CUST-1558,Professional,HealthTech,APAC,7,199,101,9,5,0
+CUST-1559,Professional,E-Commerce,APAC,9,199,95,5,6,0
+CUST-1560,Professional,EdTech,LATAM,19,199,140,2,5,0
+CUST-1561,Starter,HealthTech,LATAM,1,49,14,1,6,0
+CUST-1562,Starter,FinTech,LATAM,10,49,15,2,7,0
+CUST-1563,Starter,HealthTech,EMEA,9,49,14,1,4,1
+CUST-1564,Starter,SaaS & DevTools,LATAM,32,49,23,2,8,1
+CUST-1565,Professional,FinTech,North America,32,199,142,2,3,0
+CUST-1566,Starter,E-Commerce,APAC,6,49,5,0,5,0
+CUST-1567,Starter,EdTech,EMEA,17,49,24,3,7,0
+CUST-1568,Enterprise,HealthTech,LATAM,10,999,307,11,8,1
+CUST-1569,Starter,FinTech,EMEA,27,49,5,2,6,0
+CUST-1570,Professional,SaaS & DevTools,LATAM,35,199,94,3,5,0
+CUST-1571,Professional,FinTech,EMEA,21,199,62,5,7,0
+CUST-1572,Starter,Logistics,APAC,25,49,6,0,10,0
+CUST-1573,Professional,SaaS & DevTools,APAC,28,199,102,4,8,0
+CUST-1574,Enterprise,E-Commerce,North America,15,999,415,3,6,0
+CUST-1575,Enterprise,EdTech,North America,4,999,405,5,8,0
+CUST-1576,Starter,E-Commerce,LATAM,29,49,18,3,7,0
+CUST-1577,Enterprise,HealthTech,APAC,9,999,670,7,6,0
+CUST-1578,Professional,FinTech,EMEA,27,199,135,3,5,0
+CUST-1579,Starter,Logistics,EMEA,26,49,2,3,7,0
+CUST-1580,Professional,SaaS & DevTools,EMEA,19,199,99,2,8,0
+CUST-1581,Enterprise,SaaS & DevTools,North America,28,999,387,10,10,0
+CUST-1582,Professional,FinTech,EMEA,17,199,85,3,5,0
+CUST-1583,Starter,Logistics,North America,20,49,14,0,3,0
+CUST-1584,Professional,FinTech,North America,23,199,144,3,6,0
+CUST-1585,Starter,HealthTech,LATAM,32,49,17,3,5,1
+CUST-1586,Starter,E-Commerce,EMEA,33,49,19,1,6,0
+CUST-1587,Starter,SaaS & DevTools,EMEA,5,49,6,3,5,0
+CUST-1588,Starter,HealthTech,APAC,34,49,19,1,6,0
+CUST-1589,Starter,E-Commerce,LATAM,11,49,4,0,10,0
+CUST-1590,Starter,HealthTech,APAC,3,49,5,0,6,0
+CUST-1591,Professional,Logistics,LATAM,33,199,20,4,4,1
+CUST-1592,Starter,SaaS & DevTools,EMEA,11,49,14,0,9,0
+CUST-1593,Starter,FinTech,North America,16,49,20,1,6,0
+CUST-1594,Enterprise,FinTech,North America,18,999,268,7,7,1
+CUST-1595,Professional,E-Commerce,North America,30,199,99,0,6,0
+CUST-1596,Professional,EdTech,North America,10,199,51,3,9,0
+CUST-1597,Starter,Logistics,North America,18,49,9,3,7,0
+CUST-1598,Starter,E-Commerce,APAC,19,49,5,1,6,0
+CUST-1599,Starter,EdTech,LATAM,13,49,4,0,7,0
+CUST-1600,Starter,HealthTech,EMEA,3,49,17,2,9,0
+CUST-1601,Starter,Logistics,APAC,10,49,4,1,7,0
+CUST-1602,Starter,HealthTech,LATAM,1,49,7,1,7,1
+CUST-1603,Starter,SaaS & DevTools,North America,27,49,24,2,8,0
+CUST-1604,Starter,Logistics,LATAM,8,49,17,2,6,0
+CUST-1605,Professional,EdTech,LATAM,17,199,20,5,8,0
+CUST-1606,Starter,SaaS & DevTools,North America,9,49,8,1,8,0
+CUST-1607,Starter,FinTech,North America,6,49,16,0,6,1
+CUST-1608,Professional,EdTech,North America,25,199,119,3,7,0
+CUST-1609,Professional,E-Commerce,EMEA,28,199,43,3,4,0
+CUST-1610,Starter,FinTech,North America,33,49,13,4,9,0
+CUST-1611,Professional,FinTech,EMEA,9,199,114,2,8,0
+CUST-1612,Professional,E-Commerce,North America,18,199,43,2,6,0
+CUST-1613,Starter,Logistics,EMEA,21,49,20,1,6,1
+CUST-1614,Enterprise,FinTech,LATAM,2,999,480,3,8,0
+CUST-1615,Enterprise,EdTech,APAC,15,999,510,9,10,0
+CUST-1616,Starter,SaaS & DevTools,LATAM,28,49,10,2,9,0
+CUST-1617,Starter,FinTech,LATAM,18,49,19,1,4,0
+CUST-1618,Enterprise,EdTech,North America,34,999,348,3,7,0
+CUST-1619,Professional,HealthTech,EMEA,22,199,147,5,7,0
+CUST-1620,Starter,EdTech,APAC,11,49,21,2,8,1
+CUST-1621,Starter,SaaS & DevTools,North America,13,49,13,1,8,1
+CUST-1622,Starter,EdTech,North America,4,49,22,0,8,0
+CUST-1623,Professional,E-Commerce,North America,22,199,31,1,6,0
+CUST-1624,Professional,SaaS & DevTools,LATAM,7,199,45,2,6,0
+CUST-1625,Starter,Logistics,EMEA,24,49,13,2,6,0
+CUST-1626,Professional,HealthTech,EMEA,4,199,105,4,2,0
+CUST-1627,Professional,E-Commerce,APAC,28,199,106,5,6,0
+CUST-1628,Starter,Logistics,EMEA,15,49,16,3,8,0
+CUST-1629,Starter,EdTech,EMEA,1,49,5,3,8,0
+CUST-1630,Professional,SaaS & DevTools,North America,3,199,96,5,6,0
+CUST-1631,Enterprise,HealthTech,North America,14,999,431,4,5,0
+CUST-1632,Professional,E-Commerce,LATAM,1,199,85,3,6,0
+CUST-1633,Professional,Logistics,North America,21,199,85,2,6,0
+CUST-1634,Starter,Logistics,North America,29,49,19,3,5,1
+CUST-1635,Starter,HealthTech,North America,5,49,5,1,6,0
+CUST-1636,Professional,EdTech,North America,10,199,24,3,10,0
+CUST-1637,Starter,HealthTech,LATAM,28,49,17,0,8,0
+CUST-1638,Starter,Logistics,North America,21,49,20,0,10,1
+CUST-1639,Starter,FinTech,APAC,7,49,16,1,7,0
+CUST-1640,Starter,E-Commerce,APAC,3,49,9,1,6,0
+CUST-1641,Starter,HealthTech,APAC,20,49,7,3,10,0
+CUST-1642,Starter,Logistics,APAC,19,49,10,1,10,0
+CUST-1643,Starter,EdTech,North America,35,49,20,1,9,0
+CUST-1644,Starter,Logistics,APAC,4,49,9,0,6,1
+CUST-1645,Enterprise,EdTech,North America,5,999,192,6,9,0
+CUST-1646,Professional,HealthTech,LATAM,1,199,36,2,9,0
+CUST-1647,Professional,EdTech,APAC,4,199,99,1,5,0
+CUST-1648,Professional,SaaS & DevTools,EMEA,12,199,37,1,6,0
+CUST-1649,Professional,SaaS & DevTools,APAC,27,199,53,7,9,0
+CUST-1650,Starter,SaaS & DevTools,APAC,23,49,16,1,6,1
+CUST-1651,Professional,FinTech,North America,25,199,54,2,7,0
+CUST-1652,Professional,HealthTech,APAC,21,199,98,3,7,0
+CUST-1653,Professional,Logistics,EMEA,24,199,51,2,9,1
+CUST-1654,Starter,Logistics,North America,25,49,4,2,3,0
+CUST-1655,Starter,FinTech,North America,32,49,6,1,5,1
+CUST-1656,Starter,EdTech,LATAM,32,49,24,2,4,0
+CUST-1657,Starter,FinTech,LATAM,5,49,9,0,10,1
+CUST-1658,Professional,EdTech,APAC,16,199,27,2,4,0
+CUST-1659,Professional,EdTech,LATAM,33,199,90,2,9,0
+CUST-1660,Starter,E-Commerce,LATAM,21,49,10,1,4,1
+CUST-1661,Enterprise,Logistics,LATAM,9,999,746,5,8,0
+CUST-1662,Professional,SaaS & DevTools,North America,6,199,104,2,8,0
+CUST-1663,Starter,EdTech,North America,35,49,4,2,5,1
+CUST-1664,Starter,E-Commerce,North America,22,49,11,1,5,1
+CUST-1665,Starter,Logistics,LATAM,5,49,20,2,6,1
+CUST-1666,Starter,SaaS & DevTools,North America,23,49,19,3,8,0
+CUST-1667,Starter,EdTech,LATAM,17,49,22,1,2,0
+CUST-1668,Starter,EdTech,North America,12,49,5,1,6,1
+CUST-1669,Starter,FinTech,North America,23,49,11,3,4,0
+CUST-1670,Starter,FinTech,EMEA,16,49,12,0,8,0
+CUST-1671,Enterprise,Logistics,APAC,3,999,685,5,7,0
+CUST-1672,Starter,SaaS & DevTools,LATAM,30,49,17,1,10,0
+CUST-1673,Professional,EdTech,EMEA,22,199,111,2,7,0
+CUST-1674,Starter,Logistics,North America,9,49,16,2,7,0
+CUST-1675,Enterprise,Logistics,LATAM,29,999,342,7,4,0
+CUST-1676,Starter,HealthTech,North America,23,49,20,4,7,0
+CUST-1677,Starter,FinTech,APAC,13,49,17,4,5,0
+CUST-1678,Enterprise,SaaS & DevTools,EMEA,32,999,599,3,3,0
+CUST-1679,Enterprise,EdTech,APAC,23,999,646,3,8,0
+CUST-1680,Enterprise,Logistics,EMEA,17,999,307,9,7,0
+CUST-1681,Starter,EdTech,North America,21,49,14,1,3,0
+CUST-1682,Starter,HealthTech,APAC,2,49,16,0,3,0
+CUST-1683,Professional,SaaS & DevTools,APAC,6,199,99,7,7,0
+CUST-1684,Enterprise,Logistics,North America,18,999,755,9,7,1
+CUST-1685,Professional,EdTech,APAC,30,199,112,3,3,0
+CUST-1686,Professional,FinTech,LATAM,22,199,64,5,3,1
+CUST-1687,Starter,HealthTech,EMEA,33,49,21,4,7,0
+CUST-1688,Professional,SaaS & DevTools,EMEA,30,199,107,2,3,1
+CUST-1689,Starter,HealthTech,EMEA,17,49,11,3,5,1
+CUST-1690,Starter,FinTech,LATAM,32,49,18,0,9,0
+CUST-1691,Starter,SaaS & DevTools,EMEA,14,49,6,0,8,0
+CUST-1692,Professional,HealthTech,North America,10,199,40,5,9,1
+CUST-1693,Starter,E-Commerce,APAC,34,49,10,1,2,0
+CUST-1694,Starter,FinTech,LATAM,9,49,8,0,4,0
+CUST-1695,Professional,FinTech,EMEA,28,199,61,1,3,0
+CUST-1696,Starter,FinTech,North America,11,49,21,3,7,0
+CUST-1697,Professional,E-Commerce,APAC,14,199,71,5,9,0
+CUST-1698,Starter,E-Commerce,APAC,19,49,16,2,9,0
+CUST-1699,Professional,EdTech,LATAM,15,199,72,5,7,0
+CUST-1700,Professional,Logistics,LATAM,28,199,99,2,5,0
+CUST-1701,Starter,HealthTech,LATAM,24,49,10,0,4,1
+CUST-1702,Starter,EdTech,North America,8,49,20,1,7,0
+CUST-1703,Starter,HealthTech,North America,9,49,16,2,6,0
+CUST-1704,Starter,Logistics,LATAM,33,49,14,2,7,0
+CUST-1705,Enterprise,E-Commerce,EMEA,33,999,792,7,3,0
+CUST-1706,Starter,Logistics,APAC,19,49,16,1,8,0
+CUST-1707,Enterprise,E-Commerce,APAC,3,999,585,2,8,0
+CUST-1708,Starter,Logistics,North America,10,49,2,5,4,0
+CUST-1709,Professional,EdTech,APAC,1,199,130,6,5,1
+CUST-1710,Professional,SaaS & DevTools,EMEA,29,199,130,3,6,0
+CUST-1711,Professional,EdTech,APAC,34,199,67,2,10,0
+CUST-1712,Professional,HealthTech,North America,13,199,134,3,8,0
+CUST-1713,Starter,EdTech,North America,1,49,11,2,6,1
+CUST-1714,Starter,FinTech,EMEA,34,49,21,2,7,1
+CUST-1715,Enterprise,HealthTech,EMEA,29,999,566,4,5,0
+CUST-1716,Enterprise,Logistics,APAC,13,999,685,10,9,0
+CUST-1717,Enterprise,HealthTech,APAC,29,999,781,2,4,0
+CUST-1718,Starter,SaaS & DevTools,North America,24,49,18,1,6,0
+CUST-1719,Professional,E-Commerce,EMEA,26,199,29,7,8,0
+CUST-1720,Enterprise,Logistics,EMEA,17,999,463,10,6,0
+CUST-1721,Starter,HealthTech,EMEA,7,49,13,2,4,0
+CUST-1722,Starter,Logistics,APAC,13,49,12,0,5,0
+CUST-1723,Professional,Logistics,EMEA,5,199,91,3,8,0
+CUST-1724,Professional,Logistics,North America,26,199,130,3,9,0
+CUST-1725,Enterprise,E-Commerce,North America,3,999,424,3,10,0
+CUST-1726,Starter,EdTech,APAC,7,49,15,2,9,0
+CUST-1727,Professional,Logistics,LATAM,1,199,66,2,5,1
+CUST-1728,Starter,FinTech,APAC,17,49,12,2,4,1
+CUST-1729,Starter,SaaS & DevTools,LATAM,25,49,8,1,6,0
+CUST-1730,Starter,E-Commerce,EMEA,3,49,7,0,5,1
+CUST-1731,Enterprise,HealthTech,APAC,15,999,151,4,10,0
+CUST-1732,Professional,E-Commerce,North America,29,199,72,1,7,0
+CUST-1733,Professional,HealthTech,EMEA,32,199,39,2,8,0
+CUST-1734,Starter,E-Commerce,North America,26,49,20,1,7,0
+CUST-1735,Enterprise,HealthTech,EMEA,16,999,119,3,5,1
+CUST-1736,Starter,Logistics,APAC,25,49,17,0,7,0
+CUST-1737,Enterprise,EdTech,LATAM,28,999,519,7,7,0
+CUST-1738,Starter,HealthTech,EMEA,9,49,14,3,8,0
+CUST-1739,Starter,HealthTech,LATAM,1,49,14,2,9,0
+CUST-1740,Professional,FinTech,EMEA,29,199,119,2,7,0
+CUST-1741,Starter,HealthTech,North America,22,49,22,0,7,0
+CUST-1742,Professional,FinTech,North America,16,199,32,0,6,0
+CUST-1743,Professional,SaaS & DevTools,EMEA,7,199,138,2,10,0
+CUST-1744,Starter,Logistics,LATAM,14,49,9,4,10,0
+CUST-1745,Enterprise,FinTech,APAC,29,999,610,2,7,0
+CUST-1746,Starter,EdTech,APAC,19,49,12,0,4,1
+CUST-1747,Professional,Logistics,North America,19,199,132,5,4,1
+CUST-1748,Enterprise,FinTech,APAC,2,999,316,6,7,0
+CUST-1749,Professional,Logistics,North America,15,199,106,2,5,0
+CUST-1750,Starter,Logistics,APAC,3,49,5,3,8,0
+CUST-1751,Enterprise,Logistics,EMEA,11,999,357,3,10,0
+CUST-1752,Professional,SaaS & DevTools,North America,30,199,100,5,9,0
+CUST-1753,Starter,EdTech,North America,18,49,18,0,7,0
+CUST-1754,Starter,E-Commerce,EMEA,2,49,24,1,10,1
+CUST-1755,Professional,E-Commerce,North America,32,199,57,2,5,0
+CUST-1756,Professional,FinTech,APAC,8,199,123,3,8,0
+CUST-1757,Professional,Logistics,APAC,22,199,105,5,5,0
+CUST-1758,Enterprise,FinTech,North America,6,999,265,8,8,0
+CUST-1759,Professional,SaaS & DevTools,APAC,12,199,126,4,6,0
+CUST-1760,Starter,SaaS & DevTools,LATAM,15,49,13,2,9,0
+CUST-1761,Starter,HealthTech,North America,28,49,17,2,5,0
+CUST-1762,Starter,SaaS & DevTools,EMEA,18,49,20,3,5,0
+CUST-1763,Professional,HealthTech,LATAM,2,199,35,3,4,0
+CUST-1764,Starter,EdTech,North America,13,49,6,0,8,0
+CUST-1765,Professional,FinTech,EMEA,15,199,89,3,4,0
+CUST-1766,Professional,EdTech,APAC,20,199,121,4,8,0
+CUST-1767,Enterprise,SaaS & DevTools,EMEA,29,999,582,8,10,0
+CUST-1768,Starter,EdTech,LATAM,29,49,8,2,6,0
+CUST-1769,Enterprise,EdTech,APAC,3,999,563,8,10,0
+CUST-1770,Starter,EdTech,North America,19,49,22,4,6,0
+CUST-1771,Enterprise,SaaS & DevTools,APAC,3,999,180,11,7,0
+CUST-1772,Starter,Logistics,North America,14,49,10,2,7,0
+CUST-1773,Starter,EdTech,North America,4,49,3,3,5,1
+CUST-1774,Professional,HealthTech,EMEA,11,199,115,7,6,1
+CUST-1775,Starter,SaaS & DevTools,EMEA,31,49,11,3,6,1
+CUST-1776,Starter,EdTech,EMEA,32,49,24,2,5,0
+CUST-1777,Professional,Logistics,LATAM,27,199,128,5,4,0
+CUST-1778,Professional,SaaS & DevTools,LATAM,30,199,84,5,4,0
+CUST-1779,Professional,E-Commerce,EMEA,2,199,30,4,3,0
+CUST-1780,Professional,Logistics,LATAM,9,199,71,4,8,0
+CUST-1781,Professional,HealthTech,APAC,28,199,125,5,6,0
+CUST-1782,Starter,EdTech,APAC,31,49,3,1,9,0
+CUST-1783,Starter,E-Commerce,LATAM,34,49,13,0,7,0
+CUST-1784,Starter,E-Commerce,LATAM,15,49,6,1,5,0
+CUST-1785,Enterprise,SaaS & DevTools,APAC,25,999,305,7,8,0
+CUST-1786,Professional,E-Commerce,North America,8,199,47,6,6,0
+CUST-1787,Starter,HealthTech,APAC,9,49,10,2,6,0
+CUST-1788,Professional,HealthTech,APAC,32,199,108,5,7,0
+CUST-1789,Enterprise,FinTech,LATAM,17,999,785,7,10,0
+CUST-1790,Starter,HealthTech,APAC,35,49,20,1,9,1
+CUST-1791,Professional,Logistics,LATAM,19,199,51,3,7,0
+CUST-1792,Professional,E-Commerce,LATAM,29,199,118,3,10,0
+CUST-1793,Professional,HealthTech,EMEA,7,199,60,1,7,0
+CUST-1794,Starter,SaaS & DevTools,APAC,28,49,24,2,10,0
+CUST-1795,Enterprise,FinTech,North America,9,999,112,5,7,0
+CUST-1796,Enterprise,E-Commerce,EMEA,28,999,625,3,10,0
+CUST-1797,Professional,FinTech,LATAM,6,199,57,2,5,0
+CUST-1798,Professional,E-Commerce,LATAM,29,199,34,2,8,0
+CUST-1799,Enterprise,SaaS & DevTools,North America,17,999,424,5,9,0
+CUST-1800,Professional,FinTech,LATAM,16,199,124,9,9,0
+CUST-1801,Starter,EdTech,APAC,23,49,5,3,10,0
+CUST-1802,Professional,Logistics,EMEA,31,199,88,4,9,0
+CUST-1803,Professional,Logistics,LATAM,3,199,120,4,6,0
+CUST-1804,Starter,E-Commerce,LATAM,21,49,6,2,5,0
+CUST-1805,Professional,EdTech,North America,26,199,100,4,7,0
+CUST-1806,Enterprise,FinTech,APAC,22,999,318,6,8,1
+CUST-1807,Enterprise,EdTech,LATAM,12,999,320,8,9,0
+CUST-1808,Professional,EdTech,North America,13,199,119,3,4,0
+CUST-1809,Starter,FinTech,LATAM,11,49,22,2,7,0
+CUST-1810,Enterprise,SaaS & DevTools,North America,16,999,124,7,6,1
+CUST-1811,Enterprise,EdTech,North America,8,999,303,5,9,1
+CUST-1812,Starter,EdTech,APAC,2,49,10,1,9,0
+CUST-1813,Enterprise,SaaS & DevTools,LATAM,30,999,166,5,8,0
+CUST-1814,Enterprise,EdTech,APAC,30,999,458,1,6,1
+CUST-1815,Professional,EdTech,North America,12,199,22,2,1,1
+CUST-1816,Professional,EdTech,EMEA,10,199,113,2,4,0
+CUST-1817,Starter,Logistics,LATAM,11,49,18,0,7,0
+CUST-1818,Starter,HealthTech,EMEA,15,49,17,0,3,0
+CUST-1819,Starter,SaaS & DevTools,LATAM,16,49,14,0,8,0
+CUST-1820,Enterprise,EdTech,APAC,17,999,581,9,5,1
+CUST-1821,Starter,Logistics,APAC,26,49,14,2,9,1
+CUST-1822,Starter,SaaS & DevTools,APAC,2,49,17,0,6,0
+CUST-1823,Starter,E-Commerce,APAC,12,49,21,0,6,0
+CUST-1824,Professional,E-Commerce,APAC,26,199,33,3,7,0
+CUST-1825,Enterprise,EdTech,EMEA,23,999,508,7,7,0
+CUST-1826,Starter,Logistics,APAC,18,49,20,1,6,0
+CUST-1827,Starter,Logistics,North America,32,49,17,1,8,0
+CUST-1828,Professional,SaaS & DevTools,North America,3,199,26,2,6,0
+CUST-1829,Professional,SaaS & DevTools,EMEA,3,199,67,2,5,1
+CUST-1830,Starter,Logistics,LATAM,30,49,17,2,5,0
+CUST-1831,Professional,SaaS & DevTools,North America,1,199,58,1,8,0
+CUST-1832,Starter,Logistics,LATAM,30,49,9,2,6,0
+CUST-1833,Starter,HealthTech,EMEA,32,49,8,0,8,1
+CUST-1834,Professional,Logistics,LATAM,28,199,120,2,8,0
+CUST-1835,Starter,E-Commerce,LATAM,21,49,21,2,5,1
+CUST-1836,Enterprise,SaaS & DevTools,LATAM,13,999,589,8,7,0
+CUST-1837,Starter,Logistics,LATAM,27,49,2,2,5,1
+CUST-1838,Professional,Logistics,EMEA,7,199,86,1,8,0
+CUST-1839,Professional,SaaS & DevTools,North America,22,199,138,0,5,0
+CUST-1840,Starter,HealthTech,APAC,10,49,9,0,4,1
+CUST-1841,Professional,HealthTech,LATAM,15,199,145,3,9,0
+CUST-1842,Starter,SaaS & DevTools,North America,15,49,22,3,9,1
+CUST-1843,Enterprise,FinTech,North America,4,999,509,5,9,0
+CUST-1844,Starter,SaaS & DevTools,EMEA,32,49,17,2,5,0
+CUST-1845,Starter,SaaS & DevTools,North America,23,49,17,1,6,1
+CUST-1846,Starter,HealthTech,EMEA,6,49,19,1,1,0
+CUST-1847,Enterprise,HealthTech,LATAM,24,999,208,5,9,0
+CUST-1848,Professional,SaaS & DevTools,LATAM,20,199,81,1,7,0
+CUST-1849,Professional,SaaS & DevTools,APAC,20,199,137,0,8,0
+CUST-1850,Starter,SaaS & DevTools,APAC,12,49,6,1,5,0
+CUST-1851,Professional,HealthTech,APAC,33,199,64,2,6,0
+CUST-1852,Starter,SaaS & DevTools,North America,28,49,18,1,3,0
+CUST-1853,Enterprise,SaaS & DevTools,LATAM,8,999,220,5,6,0
+CUST-1854,Starter,EdTech,EMEA,1,49,20,2,6,0
+CUST-1855,Starter,FinTech,APAC,22,49,7,0,7,0
+CUST-1856,Starter,E-Commerce,EMEA,6,49,19,1,5,0
+CUST-1857,Professional,FinTech,EMEA,21,199,138,3,7,0
+CUST-1858,Professional,EdTech,APAC,32,199,95,2,8,0
+CUST-1859,Starter,E-Commerce,LATAM,35,49,4,2,7,0
+CUST-1860,Professional,SaaS & DevTools,APAC,15,199,63,4,4,0
+CUST-1861,Professional,EdTech,EMEA,5,199,139,2,6,0
+CUST-1862,Professional,SaaS & DevTools,APAC,6,199,114,1,8,0
+CUST-1863,Starter,HealthTech,EMEA,25,49,19,1,5,1
+CUST-1864,Starter,Logistics,EMEA,29,49,18,0,4,0
+CUST-1865,Professional,EdTech,APAC,7,199,22,3,9,0
+CUST-1866,Starter,HealthTech,North America,13,49,8,0,8,0
+CUST-1867,Starter,EdTech,APAC,18,49,23,4,8,0
+CUST-1868,Enterprise,EdTech,North America,2,999,739,5,9,0
+CUST-1869,Enterprise,HealthTech,EMEA,8,999,149,6,9,0
+CUST-1870,Starter,E-Commerce,EMEA,11,49,12,3,10,1
+CUST-1871,Starter,FinTech,North America,33,49,4,1,8,1
+CUST-1872,Professional,SaaS & DevTools,EMEA,27,199,99,7,7,0
+CUST-1873,Starter,EdTech,North America,20,49,20,2,9,0
+CUST-1874,Starter,SaaS & DevTools,North America,12,49,10,0,8,0
+CUST-1875,Starter,Logistics,EMEA,31,49,12,0,9,0
+CUST-1876,Professional,HealthTech,LATAM,27,199,118,3,7,0
+CUST-1877,Professional,SaaS & DevTools,North America,32,199,122,0,10,0
+CUST-1878,Starter,HealthTech,APAC,10,49,5,1,7,0
+CUST-1879,Starter,SaaS & DevTools,APAC,3,49,21,2,7,1
+CUST-1880,Starter,FinTech,EMEA,27,49,10,2,10,0
+CUST-1881,Professional,FinTech,LATAM,35,199,24,4,6,0
+CUST-1882,Starter,FinTech,EMEA,31,49,5,1,8,1
+CUST-1883,Starter,FinTech,LATAM,15,49,5,1,3,1
+CUST-1884,Professional,FinTech,North America,16,199,147,5,9,0
+CUST-1885,Starter,FinTech,North America,13,49,17,4,8,0
+CUST-1886,Professional,HealthTech,North America,35,199,149,4,8,0
+CUST-1887,Starter,EdTech,North America,11,49,20,3,5,0
+CUST-1888,Starter,SaaS & DevTools,APAC,21,49,22,2,10,0
+CUST-1889,Starter,FinTech,APAC,11,49,22,5,7,0
+CUST-1890,Professional,HealthTech,EMEA,30,199,120,6,5,0
+CUST-1891,Enterprise,HealthTech,LATAM,35,999,387,8,9,0
+CUST-1892,Enterprise,HealthTech,North America,22,999,790,6,9,0
+CUST-1893,Starter,EdTech,North America,31,49,17,2,8,0
+CUST-1894,Professional,SaaS & DevTools,LATAM,14,199,28,2,6,0
+CUST-1895,Starter,EdTech,LATAM,24,49,23,2,8,1
+CUST-1896,Starter,E-Commerce,EMEA,32,49,17,0,5,0
+CUST-1897,Enterprise,HealthTech,LATAM,32,999,633,5,10,0
+CUST-1898,Starter,E-Commerce,North America,15,49,4,3,8,0
+CUST-1899,Starter,Logistics,North America,35,49,19,0,3,1
+CUST-1900,Starter,FinTech,North America,3,49,16,2,8,0
+CUST-1901,Starter,FinTech,North America,16,49,21,0,8,1
+CUST-1902,Starter,EdTech,North America,5,49,22,0,6,0
+CUST-1903,Professional,SaaS & DevTools,EMEA,21,199,113,3,8,0
+CUST-1904,Starter,E-Commerce,North America,10,49,11,2,10,0
+CUST-1905,Enterprise,SaaS & DevTools,EMEA,19,999,165,0,10,0
+CUST-1906,Enterprise,EdTech,North America,25,999,728,4,7,0
+CUST-1907,Starter,FinTech,APAC,4,49,4,1,5,0
+CUST-1908,Starter,SaaS & DevTools,APAC,29,49,20,1,8,0
+CUST-1909,Starter,SaaS & DevTools,APAC,19,49,17,0,6,0
+CUST-1910,Professional,FinTech,APAC,2,199,66,0,6,0
+CUST-1911,Starter,E-Commerce,EMEA,10,49,11,3,9,0
+CUST-1912,Professional,FinTech,EMEA,25,199,76,2,5,0
+CUST-1913,Starter,SaaS & DevTools,LATAM,20,49,20,1,5,0
+CUST-1914,Professional,E-Commerce,North America,19,199,63,1,8,0
+CUST-1915,Starter,E-Commerce,APAC,23,49,3,1,10,1
+CUST-1916,Starter,FinTech,EMEA,24,49,7,3,7,1
+CUST-1917,Enterprise,SaaS & DevTools,North America,11,999,610,7,9,0
+CUST-1918,Professional,EdTech,North America,34,199,45,4,7,0
+CUST-1919,Starter,SaaS & DevTools,EMEA,28,49,15,1,4,0
+CUST-1920,Enterprise,HealthTech,APAC,5,999,103,7,10,1
+CUST-1921,Professional,Logistics,LATAM,5,199,69,1,7,0
+CUST-1922,Enterprise,EdTech,North America,21,999,567,10,10,0
+CUST-1923,Professional,E-Commerce,LATAM,12,199,34,2,10,0
+CUST-1924,Starter,EdTech,APAC,4,49,21,1,5,1
+CUST-1925,Starter,E-Commerce,APAC,20,49,10,3,6,0
+CUST-1926,Starter,E-Commerce,LATAM,25,49,5,0,7,0
+CUST-1927,Professional,EdTech,APAC,14,199,76,2,7,0
+CUST-1928,Professional,E-Commerce,North America,11,199,86,3,7,0
+CUST-1929,Starter,E-Commerce,LATAM,32,49,18,0,6,0
+CUST-1930,Starter,HealthTech,APAC,11,49,22,1,7,0
+CUST-1931,Enterprise,SaaS & DevTools,LATAM,18,999,482,3,7,0
+CUST-1932,Enterprise,SaaS & DevTools,North America,27,999,682,3,10,0
+CUST-1933,Professional,Logistics,APAC,18,199,65,2,6,0
+CUST-1934,Starter,Logistics,North America,23,49,24,2,7,0
+CUST-1935,Starter,HealthTech,APAC,11,49,8,1,7,1
+CUST-1936,Starter,Logistics,EMEA,21,49,9,1,5,1
+CUST-1937,Enterprise,EdTech,APAC,5,999,710,7,4,0
+CUST-1938,Starter,FinTech,LATAM,23,49,23,1,6,0
+CUST-1939,Professional,FinTech,APAC,25,199,34,5,3,0
+CUST-1940,Starter,FinTech,North America,10,49,8,2,4,1
+CUST-1941,Professional,HealthTech,North America,22,199,84,0,6,0
+CUST-1942,Professional,HealthTech,APAC,19,199,67,5,4,0
+CUST-1943,Enterprise,E-Commerce,LATAM,1,999,211,4,8,0
+CUST-1944,Starter,FinTech,EMEA,7,49,24,6,8,1
+CUST-1945,Starter,EdTech,LATAM,4,49,11,2,5,1
+CUST-1946,Starter,Logistics,EMEA,1,49,3,2,7,0
+CUST-1947,Enterprise,EdTech,North America,15,999,274,8,4,0
+CUST-1948,Enterprise,Logistics,LATAM,12,999,647,7,8,0
+CUST-1949,Professional,FinTech,EMEA,22,199,41,1,8,0
+CUST-1950,Professional,FinTech,APAC,22,199,32,4,2,0
+CUST-1951,Professional,FinTech,North America,17,199,113,3,5,0
+CUST-1952,Starter,HealthTech,APAC,29,49,21,0,9,0
+CUST-1953,Enterprise,Logistics,North America,14,999,669,5,8,0
+CUST-1954,Starter,HealthTech,LATAM,20,49,15,0,6,0
+CUST-1955,Starter,HealthTech,LATAM,33,49,13,3,7,0
+CUST-1956,Professional,SaaS & DevTools,North America,15,199,121,5,7,0
+CUST-1957,Starter,EdTech,North America,12,49,14,2,7,0
+CUST-1958,Starter,EdTech,North America,20,49,18,2,5,0
+CUST-1959,Professional,E-Commerce,LATAM,30,199,96,3,7,0
+CUST-1960,Starter,HealthTech,EMEA,3,49,8,0,5,0
+CUST-1961,Professional,Logistics,APAC,28,199,79,2,8,0
+CUST-1962,Starter,SaaS & DevTools,APAC,26,49,16,3,10,0
+CUST-1963,Starter,SaaS & DevTools,LATAM,30,49,5,2,5,0
+CUST-1964,Starter,EdTech,APAC,13,49,15,2,8,0
+CUST-1965,Starter,HealthTech,North America,13,49,4,3,5,0
+CUST-1966,Professional,E-Commerce,EMEA,2,199,139,1,3,0
+CUST-1967,Starter,HealthTech,APAC,2,49,15,2,4,0
+CUST-1968,Professional,FinTech,EMEA,26,199,25,4,9,0
+CUST-1969,Professional,HealthTech,North America,11,199,54,4,7,0
+CUST-1970,Professional,FinTech,APAC,8,199,104,2,9,0
+CUST-1971,Enterprise,FinTech,LATAM,22,999,591,6,7,0
+CUST-1972,Professional,E-Commerce,EMEA,20,199,94,1,10,0
+CUST-1973,Starter,Logistics,North America,8,49,16,2,9,0
+CUST-1974,Starter,EdTech,EMEA,29,49,5,2,9,0
+CUST-1975,Starter,HealthTech,APAC,26,49,7,2,2,1
+CUST-1976,Professional,FinTech,APAC,30,199,62,7,5,1
+CUST-1977,Starter,HealthTech,LATAM,17,49,5,2,9,0
+CUST-1978,Professional,Logistics,North America,20,199,117,1,8,0
+CUST-1979,Professional,EdTech,North America,16,199,44,0,4,0
+CUST-1980,Starter,Logistics,LATAM,7,49,20,4,6,0
+CUST-1981,Professional,EdTech,LATAM,16,199,120,4,6,0
+CUST-1982,Starter,SaaS & DevTools,North America,27,49,8,0,10,0
+CUST-1983,Starter,EdTech,EMEA,23,49,20,0,4,0
+CUST-1984,Professional,E-Commerce,EMEA,24,199,109,1,2,1
+CUST-1985,Professional,Logistics,LATAM,9,199,26,2,6,0
+CUST-1986,Professional,FinTech,EMEA,35,199,61,2,7,0
+CUST-1987,Starter,SaaS & DevTools,North America,20,49,16,2,9,0
+CUST-1988,Starter,E-Commerce,APAC,17,49,18,0,7,1
+CUST-1989,Enterprise,HealthTech,APAC,31,999,428,5,6,0
+CUST-1990,Professional,Logistics,EMEA,8,199,82,4,6,0
+CUST-1991,Professional,FinTech,LATAM,15,199,46,5,7,0
+CUST-1992,Starter,EdTech,LATAM,31,49,22,0,9,0
+CUST-1993,Professional,FinTech,LATAM,30,199,48,3,7,0
+CUST-1994,Starter,HealthTech,LATAM,20,49,6,2,5,1
+CUST-1995,Starter,SaaS & DevTools,LATAM,12,49,22,2,5,0
+CUST-1996,Enterprise,SaaS & DevTools,EMEA,17,999,471,4,4,1
+CUST-1997,Starter,Logistics,APAC,30,49,7,3,8,0
+CUST-1998,Enterprise,SaaS & DevTools,APAC,29,999,643,10,7,0
+CUST-1999,Starter,Logistics,EMEA,19,49,14,1,7,0
+CUST-2000,Starter,Logistics,LATAM,11,49,4,1,8,0
+CUST-2001,Professional,Logistics,EMEA,34,199,32,3,9,0
+CUST-2002,Enterprise,EdTech,APAC,7,999,589,9,6,0
+CUST-2003,Professional,E-Commerce,North America,34,199,126,5,7,1
+CUST-2004,Enterprise,Logistics,EMEA,20,999,189,10,5,0
+CUST-2005,Professional,Logistics,LATAM,24,199,124,4,4,0
+CUST-2006,Professional,E-Commerce,APAC,10,199,141,1,7,0
+CUST-2007,Enterprise,FinTech,APAC,32,999,791,9,10,0
+CUST-2008,Starter,Logistics,APAC,15,49,11,1,5,1
+CUST-2009,Professional,EdTech,APAC,20,199,62,6,5,1
+CUST-2010,Starter,SaaS & DevTools,LATAM,3,49,9,2,5,0
+CUST-2011,Enterprise,SaaS & DevTools,North America,8,999,355,3,7,0
+CUST-2012,Enterprise,HealthTech,APAC,23,999,344,7,10,0
+CUST-2013,Starter,HealthTech,EMEA,11,49,18,0,9,0
+CUST-2014,Professional,SaaS & DevTools,North America,8,199,110,3,7,0
+CUST-2015,Enterprise,SaaS & DevTools,APAC,29,999,181,8,7,0
+CUST-2016,Starter,EdTech,North America,30,49,10,0,4,0
+CUST-2017,Professional,E-Commerce,EMEA,10,199,32,3,7,0
+CUST-2018,Enterprise,HealthTech,APAC,28,999,439,3,8,0
+CUST-2019,Starter,E-Commerce,EMEA,13,49,11,2,4,1
+CUST-2020,Professional,EdTech,LATAM,32,199,49,0,6,1
+CUST-2021,Starter,SaaS & DevTools,APAC,26,49,15,0,3,0
+CUST-2022,Enterprise,Logistics,APAC,22,999,203,6,7,0
+CUST-2023,Enterprise,E-Commerce,APAC,4,999,303,7,8,0
+CUST-2024,Enterprise,SaaS & DevTools,APAC,31,999,108,4,6,0
+CUST-2025,Professional,SaaS & DevTools,LATAM,18,199,80,3,9,0
+CUST-2026,Enterprise,FinTech,APAC,24,999,281,5,7,0
+CUST-2027,Enterprise,E-Commerce,North America,23,999,521,7,6,1
+CUST-2028,Starter,Logistics,APAC,22,49,22,0,6,1
+CUST-2029,Enterprise,E-Commerce,LATAM,2,999,631,3,2,0
+CUST-2030,Starter,SaaS & DevTools,APAC,31,49,10,0,9,1
+CUST-2031,Professional,Logistics,North America,11,199,26,6,7,1
+CUST-2032,Starter,EdTech,LATAM,28,49,21,0,9,0
+CUST-2033,Starter,FinTech,LATAM,32,49,19,2,9,0
+CUST-2034,Starter,SaaS & DevTools,North America,5,49,12,0,7,0
+CUST-2035,Professional,HealthTech,North America,10,199,41,2,10,0
+CUST-2036,Starter,HealthTech,North America,24,49,19,0,7,0
+CUST-2037,Professional,FinTech,North America,35,199,77,7,10,0
+CUST-2038,Starter,EdTech,North America,23,49,14,1,9,0
+CUST-2039,Starter,SaaS & DevTools,LATAM,17,49,13,2,3,0
+CUST-2040,Professional,E-Commerce,LATAM,1,199,117,3,6,0
+CUST-2041,Professional,FinTech,APAC,31,199,61,5,5,0
+CUST-2042,Starter,EdTech,APAC,31,49,12,0,9,0
+CUST-2043,Professional,E-Commerce,EMEA,34,199,134,1,6,0
+CUST-2044,Enterprise,HealthTech,APAC,9,999,149,4,2,1
+CUST-2045,Professional,HealthTech,APAC,22,199,42,5,5,0
+CUST-2046,Starter,E-Commerce,North America,13,49,8,0,9,0
+CUST-2047,Starter,FinTech,North America,25,49,14,2,7,0
+CUST-2048,Enterprise,HealthTech,APAC,18,999,788,8,10,0
+CUST-2049,Starter,SaaS & DevTools,EMEA,12,49,14,2,6,0
+CUST-2050,Enterprise,Logistics,North America,17,999,579,4,5,1
+CUST-2051,Professional,E-Commerce,APAC,15,199,115,0,3,0
+CUST-2052,Enterprise,E-Commerce,APAC,15,999,407,7,4,0
+CUST-2053,Professional,HealthTech,LATAM,15,199,134,7,7,0
+CUST-2054,Enterprise,FinTech,EMEA,13,999,310,9,8,0
+CUST-2055,Starter,SaaS & DevTools,LATAM,17,49,8,4,6,0
+CUST-2056,Professional,FinTech,EMEA,32,199,69,1,7,1
+CUST-2057,Starter,EdTech,North America,9,49,5,0,6,0
+CUST-2058,Professional,EdTech,EMEA,20,199,82,1,5,1
+CUST-2059,Professional,Logistics,APAC,26,199,105,2,6,0
+CUST-2060,Enterprise,HealthTech,APAC,27,999,269,6,5,1
+CUST-2061,Enterprise,HealthTech,EMEA,21,999,576,6,7,0
+CUST-2062,Professional,HealthTech,EMEA,18,199,114,2,7,0
+CUST-2063,Starter,Logistics,EMEA,13,49,22,1,6,0
+CUST-2064,Starter,EdTech,LATAM,16,49,22,2,7,0
+CUST-2065,Professional,FinTech,EMEA,9,199,28,2,3,1
+CUST-2066,Starter,Logistics,North America,12,49,16,2,8,0
+CUST-2067,Starter,Logistics,LATAM,19,49,24,3,6,0
+CUST-2068,Starter,FinTech,LATAM,7,49,4,3,7,0
+CUST-2069,Starter,HealthTech,EMEA,35,49,4,1,6,0
+CUST-2070,Starter,SaaS & DevTools,North America,18,49,17,1,6,0
+CUST-2071,Starter,FinTech,LATAM,16,49,14,4,6,0
+CUST-2072,Starter,EdTech,APAC,4,49,13,2,8,0
+CUST-2073,Starter,E-Commerce,LATAM,25,49,15,2,8,0
+CUST-2074,Enterprise,E-Commerce,EMEA,32,999,105,9,3,0
+CUST-2075,Starter,Logistics,North America,13,49,8,1,6,0
+CUST-2076,Starter,E-Commerce,EMEA,17,49,16,2,9,0
+CUST-2077,Professional,SaaS & DevTools,APAC,6,199,34,1,9,0
+CUST-2078,Starter,HealthTech,APAC,19,49,7,1,6,1
+CUST-2079,Enterprise,EdTech,APAC,13,999,370,6,5,1
+CUST-2080,Professional,SaaS & DevTools,EMEA,26,199,97,6,4,0
+CUST-2081,Starter,EdTech,LATAM,14,49,13,1,8,0
+CUST-2082,Starter,EdTech,EMEA,31,49,7,3,10,0
+CUST-2083,Enterprise,HealthTech,North America,4,999,612,6,8,1
+CUST-2084,Enterprise,Logistics,LATAM,8,999,437,5,4,1
+CUST-2085,Professional,E-Commerce,APAC,25,199,69,2,2,1
+CUST-2086,Professional,HealthTech,EMEA,13,199,121,4,4,0
+CUST-2087,Starter,SaaS & DevTools,APAC,32,49,12,2,7,0
+CUST-2088,Enterprise,Logistics,APAC,28,999,748,5,9,0
+CUST-2089,Starter,SaaS & DevTools,North America,30,49,16,2,6,0
+CUST-2090,Enterprise,Logistics,LATAM,3,999,504,3,6,0
+CUST-2091,Professional,SaaS & DevTools,North America,28,199,98,2,4,0
+CUST-2092,Professional,HealthTech,North America,3,199,49,5,5,1
+CUST-2093,Professional,Logistics,North America,34,199,26,2,6,0
+CUST-2094,Starter,Logistics,APAC,16,49,7,1,7,1
+CUST-2095,Starter,EdTech,North America,22,49,21,2,5,0
+CUST-2096,Starter,EdTech,North America,32,49,12,1,8,0
+CUST-2097,Starter,FinTech,LATAM,8,49,23,0,5,0
+CUST-2098,Professional,SaaS & DevTools,LATAM,8,199,51,0,8,0
+CUST-2099,Starter,EdTech,North America,6,49,11,5,9,1
+CUST-2100,Starter,FinTech,LATAM,14,49,9,3,9,0
+CUST-2101,Enterprise,EdTech,LATAM,32,999,130,4,9,0
+CUST-2102,Enterprise,SaaS & DevTools,North America,35,999,177,6,5,0
+CUST-2103,Enterprise,Logistics,APAC,10,999,254,10,7,1
+CUST-2104,Enterprise,E-Commerce,North America,3,999,690,7,10,0
+CUST-2105,Starter,SaaS & DevTools,LATAM,12,49,16,1,6,0
+CUST-2106,Starter,HealthTech,APAC,31,49,2,3,6,0
+CUST-2107,Professional,EdTech,EMEA,29,199,68,4,9,0
+CUST-2108,Professional,EdTech,APAC,5,199,37,0,5,0
+CUST-2109,Starter,Logistics,LATAM,25,49,5,2,9,0
+CUST-2110,Enterprise,HealthTech,APAC,31,999,557,8,10,0
+CUST-2111,Starter,Logistics,North America,21,49,5,4,6,0
+CUST-2112,Starter,HealthTech,EMEA,20,49,5,0,8,1
+CUST-2113,Professional,E-Commerce,EMEA,22,199,26,3,8,0
+CUST-2114,Professional,EdTech,EMEA,4,199,52,4,4,0
+CUST-2115,Professional,EdTech,LATAM,13,199,132,6,6,0
+CUST-2116,Starter,E-Commerce,LATAM,20,49,3,4,5,0
+CUST-2117,Enterprise,FinTech,EMEA,13,999,131,6,10,0
+CUST-2118,Starter,Logistics,APAC,17,49,2,1,4,0
+CUST-2119,Starter,E-Commerce,EMEA,33,49,18,1,9,0
+CUST-2120,Enterprise,Logistics,APAC,1,999,745,6,10,1
+CUST-2121,Enterprise,SaaS & DevTools,APAC,15,999,607,3,9,0
+CUST-2122,Enterprise,EdTech,LATAM,13,999,231,7,8,0
+CUST-2123,Enterprise,Logistics,APAC,17,999,406,10,10,0
+CUST-2124,Professional,HealthTech,EMEA,24,199,42,0,9,0
+CUST-2125,Professional,Logistics,LATAM,8,199,129,2,7,0
+CUST-2126,Starter,SaaS & DevTools,North America,27,49,18,2,8,0
+CUST-2127,Starter,EdTech,North America,23,49,9,1,8,0
+CUST-2128,Starter,E-Commerce,LATAM,8,49,18,1,9,0
+CUST-2129,Starter,SaaS & DevTools,EMEA,8,49,19,2,6,0
+CUST-2130,Professional,EdTech,North America,26,199,90,4,7,0
+CUST-2131,Professional,Logistics,North America,13,199,139,5,8,0
+CUST-2132,Starter,FinTech,APAC,28,49,21,0,6,0
+CUST-2133,Starter,FinTech,APAC,25,49,23,0,9,1
+CUST-2134,Professional,HealthTech,EMEA,16,199,61,0,5,0
+CUST-2135,Starter,EdTech,LATAM,2,49,8,2,6,0
+CUST-2136,Enterprise,FinTech,EMEA,18,999,512,9,7,0
+CUST-2137,Professional,E-Commerce,LATAM,17,199,91,4,10,0
+CUST-2138,Professional,EdTech,North America,30,199,89,6,4,1
+CUST-2139,Professional,E-Commerce,APAC,13,199,118,2,6,0
+CUST-2140,Enterprise,E-Commerce,EMEA,32,999,185,4,4,1
+CUST-2141,Starter,FinTech,EMEA,29,49,8,2,7,0
+CUST-2142,Professional,EdTech,LATAM,30,199,35,6,6,0
+CUST-2143,Professional,Logistics,LATAM,18,199,51,4,10,0
+CUST-2144,Starter,SaaS & DevTools,EMEA,13,49,11,1,6,0
+CUST-2145,Enterprise,FinTech,LATAM,21,999,178,5,10,0
+CUST-2146,Professional,FinTech,EMEA,30,199,79,8,6,0
+CUST-2147,Professional,Logistics,EMEA,21,199,33,1,5,0
+CUST-2148,Enterprise,EdTech,EMEA,17,999,139,4,7,0
+CUST-2149,Enterprise,EdTech,North America,19,999,124,4,9,0
+CUST-2150,Professional,E-Commerce,LATAM,15,199,39,2,5,0
+CUST-2151,Enterprise,Logistics,APAC,9,999,498,4,7,0
+CUST-2152,Professional,Logistics,APAC,10,199,33,3,7,0
+CUST-2153,Professional,EdTech,LATAM,31,199,45,2,4,1
+CUST-2154,Professional,E-Commerce,EMEA,23,199,46,2,5,0
+CUST-2155,Professional,FinTech,APAC,30,199,37,5,8,0
+CUST-2156,Starter,HealthTech,APAC,33,49,20,1,10,0
+CUST-2157,Enterprise,SaaS & DevTools,LATAM,9,999,757,4,7,0
+CUST-2158,Enterprise,FinTech,APAC,1,999,270,4,6,0
+CUST-2159,Starter,EdTech,EMEA,35,49,11,0,5,1
+CUST-2160,Enterprise,SaaS & DevTools,LATAM,11,999,509,6,9,0
+CUST-2161,Starter,HealthTech,EMEA,34,49,13,3,8,0
+CUST-2162,Starter,HealthTech,APAC,16,49,2,1,4,1
+CUST-2163,Professional,E-Commerce,APAC,9,199,113,5,6,0
+CUST-2164,Starter,SaaS & DevTools,EMEA,32,49,4,0,6,0
+CUST-2165,Enterprise,E-Commerce,North America,15,999,523,7,7,0
+CUST-2166,Enterprise,FinTech,APAC,12,999,189,8,8,0
+CUST-2167,Professional,Logistics,North America,33,199,27,4,8,0
+CUST-2168,Starter,Logistics,APAC,14,49,16,3,7,1
+CUST-2169,Starter,Logistics,North America,8,49,9,2,10,0
+CUST-2170,Professional,SaaS & DevTools,North America,8,199,20,0,6,0
+CUST-2171,Enterprise,Logistics,North America,27,999,378,6,8,0
+CUST-2172,Professional,FinTech,EMEA,12,199,148,2,7,1
+CUST-2173,Starter,E-Commerce,North America,1,49,5,0,5,0
+CUST-2174,Professional,SaaS & DevTools,North America,11,199,52,5,6,0
+CUST-2175,Professional,E-Commerce,North America,31,199,26,1,3,0
+CUST-2176,Professional,SaaS & DevTools,APAC,17,199,32,1,5,1
+CUST-2177,Starter,E-Commerce,North America,33,49,15,2,8,0
+CUST-2178,Professional,HealthTech,APAC,32,199,77,1,7,0
+CUST-2179,Professional,E-Commerce,North America,29,199,121,1,5,0
+CUST-2180,Enterprise,Logistics,North America,21,999,496,2,4,0
+CUST-2181,Starter,HealthTech,EMEA,21,49,18,3,6,0
+CUST-2182,Professional,E-Commerce,APAC,23,199,109,1,5,1
+CUST-2183,Enterprise,SaaS & DevTools,North America,6,999,580,4,7,0
+CUST-2184,Starter,SaaS & DevTools,APAC,22,49,9,2,7,0
+CUST-2185,Enterprise,SaaS & DevTools,APAC,8,999,167,4,7,0
+CUST-2186,Professional,EdTech,LATAM,35,199,106,6,8,0
+CUST-2187,Starter,FinTech,EMEA,11,49,5,2,4,1
+CUST-2188,Starter,SaaS & DevTools,EMEA,24,49,21,1,5,1
+CUST-2189,Professional,HealthTech,EMEA,21,199,22,3,7,0
+CUST-2190,Starter,SaaS & DevTools,LATAM,2,49,3,0,6,0
+CUST-2191,Professional,EdTech,LATAM,19,199,137,3,8,0
+CUST-2192,Starter,Logistics,EMEA,28,49,10,2,8,0
+CUST-2193,Professional,HealthTech,LATAM,17,199,20,1,6,0
+CUST-2194,Starter,EdTech,LATAM,6,49,3,0,9,0
+CUST-2195,Enterprise,Logistics,LATAM,19,999,448,4,4,0
+CUST-2196,Enterprise,HealthTech,EMEA,28,999,725,9,5,0
+CUST-2197,Enterprise,E-Commerce,EMEA,2,999,305,6,10,0
+CUST-2198,Professional,FinTech,EMEA,4,199,122,5,7,0
+CUST-2199,Starter,FinTech,LATAM,22,49,4,3,6,0
