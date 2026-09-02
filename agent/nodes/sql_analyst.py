@@ -1,98 +1,117 @@
 """
-SQL Analyst Node: Generates and executes DuckDB SQL queries dynamically based on dataset schema.
+SQL Analyst Node for DataToDeck
+Translates natural language questions into SQL queries over the normalized financial_metrics table
+(revenue, EBITDA, cap table entries, balance sheet items extracted from spreadsheets and PDFs)
+as well as raw tabular datasets (CSV/Parquet via DuckDB).
 """
 
 import json
+import sqlite3
+from typing import Dict, Any, List
 from langchain_core.messages import SystemMessage, HumanMessage
 from agent.state import AgentState
 from agent.llm import get_llm, extract_text
 from mcp_servers.server import execute_sql_query
+from ipo_copilot.ingestion.pipeline import DB_PATH
 
 
 def sql_analyst_node(state: AgentState) -> dict:
-    """Writes and executes SQL queries for data aggregation."""
-    dataset_path = state.get("dataset_path", "data/saas_metrics.csv")
-    schema_info = state.get("schema_info", {})
-    analysis_plan = state.get("analysis_plan", [])
-    user_query = state.get("user_query", "")
-
-    columns_list = [c["name"] for c in schema_info.get("columns", [])]
+    """Generates and executes SQL queries against normalized financial metrics or raw dataset."""
+    dataset_path = state.get("dataset_path", "")
+    query = state.get("user_query") or state.get("query", "")
     llm = get_llm()
 
-    prompt = f"""
-You are an expert Data Analyst & SQL Engineer.
-Table name to query is 'data'.
-Available Columns in table 'data': {columns_list}
-Note: If column names contain dots (like "AAPL.Close" or "AAPL.Volume"), wrap them in double quotes like `"AAPL.Close"`.
-
-Dataset Schema Details:
-{json.dumps(schema_info, indent=2)}
-
-Analysis Plan:
-{json.dumps(analysis_plan, indent=2)}
-
-User Goal: {user_query}
-
-Write 2-3 DuckDB SQL queries using ONLY the real columns present in the schema:
-1. High-level metric aggregation / overall summary query (name: 'overall_kpis').
-2. Grouping or categorical breakdown query (name: 'breakdown_analysis').
-3. Trend, volatility, or distribution query (name: 'trend_analysis').
-
-Respond ONLY with a JSON array of query objects:
-[
-  {{
-    "name": "overall_kpis",
-    "query": "SELECT COUNT(*) as total_records FROM data"
-  }},
-  {{
-    "name": "breakdown_analysis",
-    "query": "SELECT ... FROM data"
-  }}
-]
+    # 1. Querying Normalized Financial Metrics Database
+    if not dataset_path or "metrics" in query.lower() or any(m in query.lower() for m in ["revenue", "ebitda", "profit", "income", "shares", "cap table"]):
+        table_schema = """
+Table: financial_metrics
+Columns:
+- id: INTEGER PRIMARY KEY
+- entity: TEXT (Company / Issuer name)
+- statement_type: TEXT ('Income Statement', 'Balance Sheet', 'Cash Flow', 'Cap Table')
+- metric_name: TEXT ('Total Revenue', 'Gross Profit', 'EBITDA', 'Net Income', 'Cash & Cash Equivalents')
+- raw_metric_label: TEXT (Original row text)
+- fiscal_period: TEXT ('FY22', 'FY23', 'FY24')
+- metric_value: REAL (Numeric value)
+- formatted_value: TEXT (e.g. '$14.2M')
+- unit: TEXT ('USD', 'Shares', 'Percentage')
+- source_doc: TEXT ('sample_acme_ipo_model.xlsx', 'sample_acme_drhp_prospectus.pdf')
+- location_ref: TEXT ('Sheet: Income Statement, Cell: D14', 'Page 3, Table 4.1')
 """
+        prompt = f"""
+You are a Senior SQL Engineer & Financial Data Analyst.
+Write a valid SQLite SELECT query on table `financial_metrics` to answer:
+"{query}"
 
-    messages = [
-        SystemMessage(content="You are a senior SQL analyst. Return ONLY valid JSON array without extraneous markdown."),
-        HumanMessage(content=prompt)
-    ]
+Schema:
+{table_schema}
 
-    try:
-        response = llm.invoke(messages)
-        content = extract_text(response).strip()
-        if "```json" in content:
-            content = content.split("```json")[1].split("```")[0].strip()
-        elif "```" in content:
-            content = content.split("```")[1].split("```")[0].strip()
-        
-        parsed = json.loads(content.strip())
-        if isinstance(parsed, list) and all(isinstance(x, dict) for x in parsed):
-            queries_to_run = parsed
-        else:
-            queries_to_run = [{"name": "overall_kpis", "query": "SELECT COUNT(*) as total_records FROM data"}]
-    except Exception:
-        queries_to_run = [{"name": "overall_kpis", "query": "SELECT COUNT(*) as total_records FROM data"}]
+Requirements:
+1. Select metric_name, fiscal_period, metric_value, formatted_value, source_doc, location_ref.
+2. Filter appropriately with LIKE or IN clauses.
+3. ORDER BY fiscal_period ASC.
 
-    executed_queries = []
-    summary_metrics = {}
+Respond ONLY with the SQL query inside a ```sql code block.
+"""
+        try:
+            resp = llm.invoke([SystemMessage(content="You are a SQL generator."), HumanMessage(content=prompt)])
+            sql_text = extract_text(resp).strip()
+            if "```sql" in sql_text:
+                sql_str = sql_text.split("```sql")[1].split("```")[0].strip()
+            elif "```" in sql_text:
+                sql_str = sql_text.split("```")[1].split("```")[0].strip()
+            else:
+                sql_str = sql_text
+        except Exception:
+            sql_str = "SELECT metric_name, fiscal_period, metric_value, formatted_value, source_doc, location_ref FROM financial_metrics ORDER BY fiscal_period ASC LIMIT 10;"
 
-    for q in queries_to_run:
-        q_name = q.get("name", "query")
-        q_sql = q.get("query", "")
-        raw_res = execute_sql_query(q_sql, dataset_path)
+        # Execute
+        results = []
+        citations = []
+        try:
+            conn = sqlite3.connect(DB_PATH)
+            conn.row_factory = sqlite3.Row
+            cursor = conn.cursor()
+            cursor.execute(sql_str)
+            rows = cursor.fetchall()
+            conn.close()
+
+            for r in rows:
+                d = dict(r)
+                results.append(d)
+                if d.get("source_doc") and d.get("location_ref"):
+                    citations.append(f"[{d['source_doc']} | {d['location_ref']}]")
+
+            if results:
+                lines = [f"**Audit Query:** `{sql_str}`\n\n**Structured Results:**"]
+                lines.append("| Metric | Period | Value | Source Document | Location |")
+                lines.append("| :--- | :--- | :--- | :--- | :--- |")
+                for r in results:
+                    lines.append(f"| {r.get('metric_name')} | {r.get('fiscal_period')} | **{r.get('formatted_value') or r.get('metric_value')}** | {r.get('source_doc')} | {r.get('location_ref')} |")
+                answer = "\n".join(lines)
+                conf = 0.95
+            else:
+                answer = f"**Executed SQL:** `{sql_str}`\n\nNo records matched."
+                conf = 0.60
+        except Exception as e:
+            answer = f"SQL Execution Error: {str(e)}"
+            conf = 0.20
+
+        return {
+            "sql_query": sql_str,
+            "sql_result": results,
+            "citations": list(set(citations)),
+            "draft_answer": answer,
+            "confidence_score": conf,
+            "sql_queries": [{"name": "financial_metrics_query", "query": sql_str, "result": results}]
+        }
+
+    # 2. Querying Raw CSV / Parquet Dataset via DuckDB
+    else:
+        raw_res = execute_sql_query(f"SELECT * FROM '{dataset_path}' LIMIT 10", dataset_path)
         res_json = json.loads(raw_res)
-
-        executed_queries.append({
-            "name": q_name,
-            "query": q_sql,
-            "result": res_json.get("data", []),
-            "status": res_json.get("status", "error")
-        })
-
-        if q_name == "overall_kpis" and res_json.get("data"):
-            first_row = res_json["data"][0]
-            summary_metrics = first_row
-
-    return {
-        "sql_queries": executed_queries,
-        "summary_metrics": summary_metrics
-    }
+        return {
+            "sql_queries": [{"name": "raw_dataset_query", "query": f"SELECT * FROM '{dataset_path}' LIMIT 10", "result": res_json.get("data", [])}],
+            "draft_answer": f"Executed analysis on dataset: {dataset_path}",
+            "confidence_score": 0.85
+        }

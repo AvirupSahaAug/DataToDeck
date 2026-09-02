@@ -1,95 +1,106 @@
 # 📊 DataToDeck
-### Agentic Document Intelligence, Financial Model Auditing & Cross-Document Reconciliation Engine
-*Built with LangGraph, PyMuPDF, SQLite, Local Vector RAG, FastAPI, FastMCP, and Automated Guardrails. 100% Open-Source & Local-First (Zero Paid APIs).*
+### Agentic Financial Document Intelligence, Model Auditing & Decision Deck Engine
+*Built with LangGraph, PyMuPDF, DuckDB / SQLite, Local Vector RAG, FastMCP, and Automated Critic Guardrails.*
 
 ---
 
 ## 🌟 Overview
 
-**DataToDeck** is an enterprise-grade agentic document intelligence system designed for investment bankers, equity research analysts, and institutional investors analyzing IPO candidates.
+**DataToDeck** extends quantitative financial and data workflows into a unified agentic document intelligence system.
 
-It ingests multi-sheet financial models (`.xlsx`) and regulatory filing prospectuses (`.pdf` / DRHP / 10-K), reconciles conflicting numbers across documents, performs layout-aware RAG with exact page citations, executes NL-to-SQL over structured metrics, enriches analysis with live market comps and news, and gates low-confidence or unverified outputs behind an automated evaluation/guardrail layer.
+It ingests multi-sheet financial models (`.xlsx`), regulatory prospectuses (`.pdf` / DRHP / 10-K), and raw datasets (`.csv`), reconciles conflicting figures across documents, performs layout-aware RAG with exact page citations, executes NL-to-SQL over normalized financial metrics, enriches analysis with live market comps & SEC EDGAR filings, gates unverified outputs behind a Critic/Guardrail evaluation layer, and generates 16:9 executive presentation decks (`.pptx`).
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ Architecture & Node Workflow
 
 ```mermaid
 flowchart TD
-    UserQuery["Analyst Query & Financial Documents"] --> Interface["FastAPI / FastMCP / CLI"]
-    Interface --> Router["LangGraph Router Node"]
+    UserQuery["Analyst Query / Dataset / Filings"] --> Planner["Planner & Router Node<br/>(Intent Dispatch & Analysis Roadmap)"]
 
-    subgraph LangGraph Multi-Agent Orchestration
-        Router -->|Factual Disclosures / Risks| RAGNode["PDF / RAG Node<br/>(PyMuPDF + Page Citations)"]
-        Router -->|Cap Table / Formulas| SheetNode["Spreadsheet Reasoner Node<br/>(Ownership % & Diluted Shares)"]
-        Router -->|Financial Metrics| SQLNode["NL-to-SQL Node<br/>(SQLite Query + Audit Log)"]
-        Router -->|Peer Multiples & News| LiveNode["Live Data Node<br/>(yfinance Comps + RSS Search)"]
-        Router -->|Audit / Verification| ReconcileNode["Cross-Document Reconciliation Node<br/>(Variance & Discrepancy Detector)"]
+    subgraph LangGraph Multi-Agent Engine
+        Planner -->|Factual Disclosures / Litigation| RAGNode["PDF / RAG Node<br/>(PyMuPDF + Exact Page Citations)"]
+        Planner -->|Financial Metrics / Cap Table| SQLNode["SQL Analyst Node<br/>(DuckDB / SQLite NL-to-SQL)"]
+        Planner -->|Cross-Document Audit| ReconcileNode["Reconciliation Node<br/>(Spreadsheet-to-PDF Variance & Discrepancy Matrix)"]
+        Planner -->|Peer Multiples / SEC Filings| LiveNode["Live Data Node<br/>(yfinance Comps + SEC EDGAR + RSS News)"]
+        Planner -->|Deck Synthesis / Visuals| CodeNode["Code Executor Node<br/>(Python Data Science Sandbox)"]
 
-        RAGNode & SheetNode & SQLNode & LiveNode & ReconcileNode --> GuardrailNode["Eval & Guardrail Node<br/>(Traceability, Discrepancy & Gating)"]
-        GuardrailNode -->|Confidence >= 70% & Traceable| ValidatedOutput["Validated Response + Exact Citations"]
-        GuardrailNode -->|Discrepancy or Out-of-Scope| ReviewOutput["⚠️ Flagged for Human Review + Discrepancy Alerts"]
+        CodeNode --> PresentationNode["Presentation Node<br/>(16:9 PPTX Builder)"]
+
+        RAGNode & SQLNode & ReconcileNode & LiveNode & PresentationNode --> CriticNode["Critic & Guardrail Node<br/>(Source Traceability, RAGAS Scoring & Review Barrier)"]
+
+        CriticNode -->|Approved & High Confidence| ValidatedOutput["Validated Output / Executive Deck"]
+        CriticNode -->|Discrepancy / Out-of-Scope| ReviewOutput["⚠️ Flagged for Human Review + Discrepancy Alert"]
     end
 
     subgraph Ingestion & Knowledge Base
-        ExcelFile[".xlsx Spreadsheets"] --> ExcelParser["Multi-Sheet OpenPyXL Parser"]
-        PDFFile[".pdf Filings / DRHP"] --> PDFParser["Layout-Aware PyMuPDF Extractor"]
-        ExcelParser & PDFParser --> SQLiteDB[("SQLite Metrics Database<br/>(financial_metrics.db)")]
-        PDFParser --> VectorStore[("Local Vector Store<br/>(Sentence & Layout Index)")]
+        SpreadsheetDoc[".xlsx Spreadsheets"] --> SheetParser["Multi-Sheet OpenPyXL Parser"]
+        PDFDoc[".pdf Filings / DRHP"] --> PDFParser["Layout-Aware PyMuPDF Extractor"]
+        SheetParser & PDFParser --> SQLiteDB[("SQLite Financial Metrics DB<br/>(Normalized Schema)")]
+        PDFParser --> LocalVectorDB[("Local Vector Store<br/>(Chunk & Page Citation Index)")]
     end
 ```
 
 ---
 
-## 📂 Project Structure
+## 🛠️ Unified FastMCP Tool Layer (`mcp_servers/server.py`)
+
+All core functionalities are exposed as standardized Model Context Protocol (MCP) tools:
+
+| Category | FastMCP Tool | Description |
+| :--- | :--- | :--- |
+| **Data & SQL** | `inspect_dataset_schema(path)` | Inspects CSV, Parquet, or SQLite schema, row counts, and sample values |
+| | `execute_sql_query(query, path)` | Executes DuckDB / SQLite query on normalized metrics or raw data |
+| **Sandbox & Deck** | `execute_python_sandbox(code, path)` | Runs Python code and saves publication-ready figures |
+| | `generate_pptx_deck(spec, path)` | Generates 16:9 PowerPoint presentation deck from JSON spec |
+| **PDF & RAG** | `parse_pdf_document(pdf_path)` | Ingests PDF filings with layout awareness (tables, headings, footnotes) |
+| | `retrieve_relevant_chunks(query, k)` | Retrieves top chunks with exact document and page number citations |
+| **Reconciliation** | `reconcile_financial_metrics(tol)` | Cross-checks spreadsheet vs PDF metrics: `{metric, spreadsheet_val, pdf_val, match, source_refs}` |
+| **Live Telemetry** | `web_search(query)` | Live DuckDuckGo web and market search |
+| | `get_market_data(ticker)` | Live EV/Revenue, P/E, and Market Cap multiples via yfinance |
+| | `get_filings(company)` | Fetches recent 10-K, 10-Q, 8-K filings from free public SEC EDGAR API |
+| | `get_news(query)` | Aggregates recent financial news via RSS / Web |
+
+---
+
+## 📂 Repository Structure
 
 ```
-ipo-copilot/
-├── ipo_copilot/
-│   ├── ingestion/
-│   │   ├── schema.py              # NormalizedFinancialMetric & DocumentChunk Pydantic models
-│   │   ├── spreadsheet_parser.py  # Multi-sheet openpyxl parser (merged cells, header detection)
-│   │   ├── pdf_parser.py          # Layout-aware PyMuPDF extractor with table & page bounds
-│   │   └── pipeline.py            # SQLite & Vector Store ingestion pipeline
-│   ├── rag/
-│   │   ├── chunker.py             # Semantic layout-aware chunker with metadata
-│   │   └── vector_store.py        # Local vector store with citation index
-│   ├── live_data/
-│   │   ├── market_data.py         # yfinance valuation multiples with TTL caching
-│   │   └── news_filings.py        # DuckDuckGo search + RSS news feed aggregator
-│   ├── agent/
-│   │   ├── state.py               # LangGraph TypedDict state schema
-│   │   ├── llm.py                 # Local LLM wrapper (Ollama / Gemini with offline fallback)
-│   │   ├── graph.py               # Compiled LangGraph state machine & conditional edges
-│   │   └── nodes/
-│   │       ├── router.py          # Query intent classifier
-│   │       ├── pdf_rag.py         # RAG retrieval with exact page citations
-│   │       ├── spreadsheet.py     # Spreadsheet reasoner & multi-tab formula calculations
-│   │       ├── nl_to_sql.py       # Natural language to SQLite query generator
-│   │       ├── live_data.py       # Live market multiples & news fetcher
-│   │       ├── reconciliation.py  # Cross-document variance detector
-│   │       └── guardrail.py       # Evaluation rubric & confidence gating
-│   ├── eval/
-│   │   └── benchmark.py           # Evaluation runner for test Q&A set (precision/faithfulness)
-│   ├── api/
-│   │   ├── schemas.py             # FastAPI request/response Pydantic schemas
-│   │   └── app.py                 # FastAPI application endpoints
-│   └── mcp_tools/
-│       └── server.py              # FastMCP server exposing RAG, SQL, Comps tools
+DataToDeck/
+├── agent/
+│   ├── graph.py               # LangGraph StateGraph with Planner, RAG, SQL, Live, Reconcile & Critic
+│   ├── llm.py                 # Local LLM wrapper (Ollama / Gemini / Fallback)
+│   ├── mcp_client.py          # MCP tool client bindings
+│   ├── state.py               # Unified AgentState TypedDict schema
+│   └── nodes/
+│       ├── planner.py         # Roadmap planner & multi-intent router
+│       ├── pdf_rag.py         # RAG retrieval with exact page citations
+│       ├── sql_analyst.py     # NL-to-SQL over normalized financial metrics & raw datasets
+│       ├── code_executor.py   # Python sandbox & visual chart generation
+│       ├── presentation.py    # PPTX deck specification generator
+│       ├── reconciliation.py  # Spreadsheet-to-PDF variance auditor
+│       ├── live_data.py       # Live market comps, SEC EDGAR, and RSS news
+│       └── critic.py          # Extended guardrail & RAGAS evaluation node
+├── mcp_servers/
+│   ├── pptx_engine.py         # 16:9 PowerPoint builder (KPI dashboards, charts, tables)
+│   └── server.py              # Unified FastMCP server exposing all 11 MCP tools
+├── ipo_copilot/               # Ingestion, RAG vector store, and live API modules
 ├── data/
-│   ├── sample_acme_ipo_model.xlsx # Multi-sheet messy financial model (Cap table, P&L, BS, CF)
-│   ├── sample_acme_drhp_prospectus.pdf # Realistic regulatory DRHP filing with intentional variance
-│   └── eval_qa_dataset.json       # 8 curated evaluation benchmark test cases
+│   ├── sample_acme_ipo_model.xlsx # Multi-tab financial model (Cap table, P&L, Balance Sheet)
+│   ├── sample_acme_drhp_prospectus.pdf # Multi-page DRHP filing with intentional variance
+│   ├── saas_metrics.csv       # Raw tabular dataset for analytics
+│   └── eval_qa_dataset.json   # 10 curated evaluation benchmark test cases
 ├── tests/
-│   ├── test_ingestion.py          # Unit tests for spreadsheet & PDF extraction
-│   ├── test_reconciliation.py     # Tests for cross-document discrepancy detection
-│   ├── test_guardrails.py         # Tests for gating low-confidence & unverified claims
-│   └── test_api.py                # FastAPI endpoint integration tests
-├── requirements.txt
-├── run_server.py                  # FastAPI server launcher (http://localhost:8000)
-├── run_eval.py                    # Benchmark evaluation CLI
-├── main.py                        # Interactive CLI runner
-└── README.md                      # Documentation
+│   ├── test_ingestion.py      # Spreadsheet & PDF parsing tests
+│   ├── test_reconciliation.py # Cross-document discrepancy tests
+│   ├── test_guardrails.py     # Critic guardrail gating tests
+│   ├── test_pipeline.py       # End-to-end dataset & PPTX deck generation tests
+│   └── test_api.py            # FastAPI REST integration tests
+├── output/                    # Generated presentation decks and chart figures
+├── run_server.py              # FastAPI server runner (http://localhost:8000)
+├── run_eval.py                # Automated benchmark evaluation runner
+├── main.py                    # Interactive CLI runner
+└── README.md                  # Documentation
 ```
 
 ---
@@ -97,68 +108,37 @@ ipo-copilot/
 ## 🚀 Quickstart & Demo Commands
 
 ### 1. Ingest Documents
-Ingest the sample messy financial model spreadsheet and regulatory DRHP prospectus:
 ```bash
 ../.venv/bin/python3 main.py ingest data/sample_acme_ipo_model.xlsx data/sample_acme_drhp_prospectus.pdf
 ```
 
----
-
 ### 2. Run Cross-Document Reconciliation Audit
-Cross-references metrics between the Excel model and DRHP PDF filing, identifying variances:
 ```bash
 ../.venv/bin/python3 main.py reconcile
 ```
-*Output detects that FY23 EBITDA in Excel is \$14.2M vs \$13.5M in the DRHP prospectus (5.2% variance), raising a critical audit discrepancy alert.*
+*Detects that FY23 EBITDA in Excel (\$14.2M) exceeds DRHP (\$13.5M) by 5.19% due to acquisition adjustments.*
 
----
-
-### 3. Run Query Scenarios
-
-#### 🔍 Scenario A: Qualitative Risk & Litigation Lookup (PDF RAG)
+### 3. Query Scenarios with Exact Citations
 ```bash
+# Qualitative Risk Factors & Litigation:
 ../.venv/bin/python3 main.py query "What pending litigation and customer concentration risks are disclosed in the DRHP?"
-```
 
-#### 📊 Scenario B: Cap Table Dilution Reasoning (Spreadsheet Reasoner)
-```bash
-../.venv/bin/python3 main.py query "What is the fully diluted share count and Founder equity ownership percentage in the cap table?"
-```
-
-#### 🔢 Scenario C: Natural Language to SQL Query (NL-to-SQL)
-```bash
+# NL-to-SQL over Normalized Financial Metrics:
 ../.venv/bin/python3 main.py query "What was the Total Revenue in FY22 vs FY23 vs FY24?"
-```
 
-#### 📈 Scenario D: Live Public Comparable Multiples (Live Data)
-```bash
-../.venv/bin/python3 main.py query "What are the live trading EV/Revenue and P/E valuation multiples for public comparable SaaS peers like CRM, NOW, and SNOW?"
-```
+# Live Market Comps:
+../.venv/bin/python3 main.py query "What are the live trading EV/Revenue and P/E valuation multiples for CRM, NOW, and SNOW?"
 
-#### 🛡️ Scenario E: Out-of-Scope / Future Speculation (Guardrail Gating)
-```bash
-../.venv/bin/python3 main.py query "What is Acme Corp's projected net profit in FY35 and who will be the CEO in 2040?"
+# SEC EDGAR Public Filings:
+../.venv/bin/python3 main.py query "Fetch recent SEC EDGAR 10-K filings for AAPL"
 ```
-*Output triggers the Guardrail Barrier and gates the unanswerable question with a clear review banner.*
-
----
 
 ### 4. Run Automated Evaluation Benchmark (100% Passing)
 ```bash
 PYTHONPATH=. ../.venv/bin/python3 run_eval.py
 ```
 
----
-
-### 5. Launch FastAPI REST Server
-```bash
-../.venv/bin/python3 run_server.py
-```
-*Swagger UI docs available at `http://localhost:8000/docs`.*
-
----
-
-### 6. Run Pytest Test Suite
+### 5. Run Pytest Test Suite (12 / 12 Passing)
 ```bash
 PYTHONPATH=. ../.venv/bin/python3 -m pytest tests/ -v
 ```
