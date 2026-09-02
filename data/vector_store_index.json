@@ -31,5 +31,27 @@
     "metadata": {
       "line_count": 10
     }
+  },
+  {
+    "chunk_id": "apple_fy24_10k_filing.pdf_p1_c0",
+    "source_doc": "apple_fy24_10k_filing.pdf",
+    "page_number": 1,
+    "section_title": "General Information",
+    "content": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549\nFORM 10-K : ANNUAL REPORT PURSUANT TO SECTION 13 OF THE EXCHANGE ACT\nAPPLE INC. (Commission File Number 001-36743)\nOne Apple Park Way, Cupertino, California 95014\nITEM 1. BUSINESS OVERVIEW\nApple Inc. designs, manufactures, and markets smartphones (iPhone), personal computers (Mac),\ntablets (iPad), wearables, home and accessories, and sells a variety of related services.\nServices include Advertising, AppleCare, Cloud Services, Digital Content (App Store), and Payment Services.\nITEM 1A. RISK FACTORS\n1. Global Supply Chain & Component Sourcing:\nSubstantially all of the Company's manufacturing is performed by outsourced partners located primarily in Asia.\nSingle-source suppliers create concentration risk for key silicon chips and display components.\n2. Regulatory & Legal Proceedings in European Union (DMA):\nIn March 2024, the European Commission initiated non-compliance investigations under the Digital Markets Act (DMA).\nPotential fines under the DMA can reach up to 10% of total worldwide annual turnover.",
+    "chunk_type": "text",
+    "metadata": {
+      "line_count": 16
+    }
+  },
+  {
+    "chunk_id": "apple_fy24_10k_filing.pdf_p2_c0",
+    "source_doc": "apple_fy24_10k_filing.pdf",
+    "page_number": 2,
+    "section_title": "ITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA",
+    "content": "ITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA\nApple Inc. Consolidated Statements of Operations ($ in Millions)\nFinancial Metric\t\t\t\t\t\t\t\t\tFY22\t\tFY23\t\tFY24\nTotal Net Sales\t\t\t\t\t\t\t\t\t$394,328M\t\t$383,285M\t\t$391,035M\nProducts Net Sales\t\t\t\t\t\t\t\t\t$316,199M\t\t$298,085M\t\t$294,888M\nServices Net Sales\t\t\t\t\t\t\t\t\t$78,129M\t\t$85,200M\t\t$96,147M\nCost of Sales\t\t\t\t\t\t\t\t\t$223,546M\t\t$214,137M\t\t$210,352M\nGross Margin\t\t\t\t\t\t\t\t\t$170,782M\t\t$169,148M\t\t$180,683M\nOperating Expenses\t\t\t\t\t\t\t\t\t$51,345M\t\t$54,847M\t\t$57,485M\nOperating Income (EBIT)\t\t\t\t\t\t\t\t\t$119,437M\t\t$114,301M\t\t$123,198M\nNet Income\t\t\t\t\t\t\t\t\t$99,803M\t\t$96,995M\t\t$93,736M\nCash & Cash Equivalents\t\t\t\t\t\t\t\t\t$23,646M\t\t$29,965M\t\t$29,942M\n*Note: Total Net Sales includes Products revenue and high-margin Services subscription growth.",
+    "chunk_type": "table",
+    "metadata": {
+      "line_count": 13
+    }
   }
 ]

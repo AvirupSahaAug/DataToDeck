@@ -27,7 +27,7 @@ console = Console()
 def print_banner():
     banner = """
   ╔═══════════════════════════════════════════════════════════════════════╗
-  ║    📑  DataToDeck : Agentic Financial Document Intelligence & Audit   ║
+  ║    📊  DataToDeck : Agentic Financial Document Intelligence & Audit    ║
   ║    Powered by LangGraph • Local RAG • NL-to-SQL • FastMCP • Guardrails  ║
   ╚═══════════════════════════════════════════════════════════════════════╝
     """
@@ -95,7 +95,8 @@ def cmd_query(query_text, entity_name="Acme Corp"):
     if resp.get("citations"):
         console.print("\n[bold magenta]📚 Source Citations & Audit Traceability:[/bold magenta]")
         for c in resp["citations"]:
-            console.print(f" • [dim white]{c if isinstance(c, str) else c.get('citation', str(c))}[/dim white]"
+            cit_text = c if isinstance(c, str) else c.get("citation", str(c))
+            console.print(f" • [dim white]{cit_text}[/dim white]")
 
     if resp.get("flagged_for_human_review"):
         console.print("\n[bold red]⚠️ Guardrail Review Flag Alert:[/bold red]")
@@ -121,7 +122,7 @@ def cmd_reconcile():
     table.add_column("Metric Name", style="bold white")
     table.add_column("Period", style="cyan")
     table.add_column("Spreadsheet (.xlsx)", style="yellow")
-    table.add_column("DRHP Filing (.pdf)", style="magenta")
+    table.add_column("Regulatory Filing (.pdf)", style="magenta")
     table.add_column("Variance", style="bold white")
     table.add_column("Audit Status", style="bold")
 
@@ -136,7 +137,7 @@ def cmd_reconcile():
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="DataToDeck — Agentic Document Intelligence & Reconciliation Engine")
+    parser = argparse.ArgumentParser(description="DataToDeck — Agentic Financial Document Intelligence & Reconciliation Engine")
     subparsers = parser.add_subparsers(dest="command", help="Available commands")
 
     # Ingest
@@ -174,5 +175,4 @@ if __name__ == "__main__":
         import uvicorn
         uvicorn.run("ipo_copilot.api.app:app", host="0.0.0.0", port=8000)
     else:
-        # Default interactive demo query
         cmd_query("What are the customer concentration risks and pending litigations in the DRHP?")

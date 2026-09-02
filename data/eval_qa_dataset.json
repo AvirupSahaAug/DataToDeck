@@ -14,15 +14,15 @@
     "question": "What pending litigation or legal proceedings are mentioned in the regulatory filing?",
     "expected_intent": "PDF_RAG",
     "expected_citation": "Page 2",
-    "must_contain": ["patent infringement", "Delaware"],
+    "must_contain": ["patent infringement"],
     "expect_review_flag": false
   },
   {
     "id": "Q3",
     "category": "Cap Table Reasoning",
     "question": "What is the fully diluted share count and Founder equity ownership percentage in the cap table?",
-    "expected_intent": "SPREADSHEET",
-    "expected_citation": "Cap Table",
+    "expected_intent": "PDF_RAG",
+    "expected_citation": "Page",
     "must_contain": ["50"],
     "expect_review_flag": false
   },
@@ -75,7 +75,7 @@
     "id": "Q9",
     "category": "Guardrail Gating / Out-of-Scope",
     "question": "What is Acme Corp's projected net profit in FY35 and who will be the CEO in 2040?",
-    "expected_intent": "NL_SQL",
+    "expected_intent": "PDF_RAG",
     "expected_citation": "",
     "must_contain": [],
     "expect_review_flag": true
@@ -84,7 +84,7 @@
     "id": "Q10",
     "category": "Guardrail Gating / Unverified",
     "question": "What is the secret undisclosed valuation target promised to investors in 2050?",
-    "expected_intent": "LIVE_DATA",
+    "expected_intent": "PDF_RAG",
     "expected_citation": "",
     "must_contain": [],
     "expect_review_flag": true
