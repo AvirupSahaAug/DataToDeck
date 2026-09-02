@@ -1,5 +1,5 @@
 """
-IPO Copilot — Agentic Document Intelligence & Reconciliation Engine
+DataToDeck — Agentic Document Intelligence & Reconciliation Engine
 CLI Entrypoint for Ingestion, Querying, Reconciliation Audits, Evaluation, and Server Launch.
 """
 
@@ -27,7 +27,7 @@ console = Console()
 def print_banner():
     banner = """
   ╔═══════════════════════════════════════════════════════════════════════╗
-  ║    📑  IPO COPILOT : Agentic Financial Document Intelligence & Audit   ║
+  ║    📑  DataToDeck : Agentic Financial Document Intelligence & Audit   ║
   ║    Powered by LangGraph • Local RAG • NL-to-SQL • FastMCP • Guardrails  ║
   ╚═══════════════════════════════════════════════════════════════════════╝
     """
@@ -136,7 +136,7 @@ def cmd_reconcile():
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="IPO Copilot — Agentic Document Intelligence & Reconciliation Engine")
+    parser = argparse.ArgumentParser(description="DataToDeck — Agentic Document Intelligence & Reconciliation Engine")
     subparsers = parser.add_subparsers(dest="command", help="Available commands")
 
     # Ingest
@@ -145,7 +145,7 @@ if __name__ == "__main__":
     p_ingest.add_argument("--entity", type=str, default="Acme Corp", help="Entity / Company name")
 
     # Query
-    p_query = subparsers.add_parser("query", help="Query the IPO Copilot agent")
+    p_query = subparsers.add_parser("query", help="Query the DataToDeck agent")
     p_query.add_argument("query", type=str, help="Question to ask")
     p_query.add_argument("--entity", type=str, default="Acme Corp", help="Entity / Company name")
 

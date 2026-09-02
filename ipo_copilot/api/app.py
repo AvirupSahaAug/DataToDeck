@@ -1,5 +1,5 @@
 """
-FastAPI Application Server for IPO Copilot
+FastAPI Application Server for DataToDeck
 Exposes typed REST endpoints for document ingestion, agent queries, cross-document audits, and evaluation.
 """
 
@@ -17,7 +17,7 @@ from ipo_copilot.agent.state import AgentState
 from ipo_copilot.agent.nodes.reconciliation import cross_document_reconciliation
 
 app = FastAPI(
-    title="IPO Copilot API",
+    title="DataToDeck API",
     description="Agentic Document Intelligence & Reconciliation Engine for IPO Filings & Financial Models",
     version="1.0.0"
 )

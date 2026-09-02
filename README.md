@@ -1,4 +1,4 @@
-# 📑 IPO Copilot
+# 📊 DataToDeck
 ### Agentic Document Intelligence, Financial Model Auditing & Cross-Document Reconciliation Engine
 *Built with LangGraph, PyMuPDF, SQLite, Local Vector RAG, FastAPI, FastMCP, and Automated Guardrails. 100% Open-Source & Local-First (Zero Paid APIs).*
 
@@ -6,7 +6,7 @@
 
 ## 🌟 Overview
 
-**IPO Copilot** is an enterprise-grade agentic document intelligence system designed for investment bankers, equity research analysts, and institutional investors analyzing IPO candidates.
+**DataToDeck** is an enterprise-grade agentic document intelligence system designed for investment bankers, equity research analysts, and institutional investors analyzing IPO candidates.
 
 It ingests multi-sheet financial models (`.xlsx`) and regulatory filing prospectuses (`.pdf` / DRHP / 10-K), reconciles conflicting numbers across documents, performs layout-aware RAG with exact page citations, executes NL-to-SQL over structured metrics, enriches analysis with live market comps and news, and gates low-confidence or unverified outputs behind an automated evaluation/guardrail layer.
 

@@ -1,5 +1,5 @@
 """
-Evaluation Benchmark CLI for IPO Copilot
+Evaluation Benchmark CLI for DataToDeck
 Runs automated quality rubrics, faithfulness, routing, citation, and guardrail metrics.
 """
 
@@ -16,12 +16,12 @@ from ipo_copilot.eval.benchmark import run_benchmark_evaluation
 console = Console()
 
 if __name__ == "__main__":
-    console.print("\n[bold cyan]🔍 Executing IPO Copilot Automated Benchmark Suite...[/bold cyan]\n")
+    console.print("\n[bold cyan]🔍 Executing DataToDeck Automated Benchmark Suite...[/bold cyan]\n")
     report = run_benchmark_evaluation()
 
     summary = report.get("benchmark_summary", {})
     
-    table = Table(title="🏆 IPO Copilot Benchmark Results", border_style="green")
+    table = Table(title="🏆 DataToDeck Benchmark Results", border_style="green")
     table.add_column("Metric", style="bold yellow")
     table.add_column("Score", style="bold white")
 

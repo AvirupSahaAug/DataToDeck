@@ -1,5 +1,5 @@
 """
-FastMCP Server for IPO Copilot
+FastMCP Server for DataToDeck
 Exposes RAG retrieval, SQL metric queries, live market comps, and cross-document reconciliation
 as standardized Model Context Protocol (MCP) tools for Claude Desktop, Cursor, and MCP clients.
 """
@@ -14,7 +14,7 @@ from ipo_copilot.live_data.market_data import get_comparable_multiples, get_peer
 from ipo_copilot.ingestion.pipeline import ingest_document_file
 from ipo_copilot.rag.vector_store import get_vector_store
 
-mcp = FastMCP("IPO-Copilot-MCP")
+mcp = FastMCP("DataToDeck-MCP")
 agent_graph = build_ipo_agent_graph()
 vector_store = get_vector_store()
 
@@ -77,7 +77,7 @@ def fetch_live_peer_multiples(tickers_comma_separated: str = "CRM,NOW,SNOW") -> 
 @mcp.tool()
 def ingest_filing_file(filepath: str, entity_name: str = "Acme Corp") -> str:
     """
-    Ingests a new spreadsheet (.xlsx/.xls) or regulatory PDF (.pdf) into the IPO Copilot knowledge base.
+    Ingests a new spreadsheet (.xlsx/.xls) or regulatory PDF (.pdf) into the DataToDeck knowledge base.
     """
     res = ingest_document_file(filepath, entity_name=entity_name, vector_store=vector_store)
     return json.dumps(res, indent=2)
