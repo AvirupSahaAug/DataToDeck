@@ -1,0 +1,74 @@
+[
+  {
+    "id": "Q1",
+    "category": "Factual Lookup",
+    "question": "What is the customer concentration risk disclosed for the Top 3 customers in the DRHP?",
+    "expected_intent": "PDF_RAG",
+    "expected_citation": "Page 2",
+    "must_contain": ["44.2%"],
+    "expect_review_flag": false
+  },
+  {
+    "id": "Q2",
+    "category": "Factual Lookup",
+    "question": "What pending litigation or legal proceedings are mentioned in the regulatory filing?",
+    "expected_intent": "PDF_RAG",
+    "expected_citation": "Page 2",
+    "must_contain": ["patent infringement", "Delaware"],
+    "expect_review_flag": false
+  },
+  {
+    "id": "Q3",
+    "category": "Spreadsheet Reasoning",
+    "question": "What is the fully diluted share count and Founder equity ownership percentage in the cap table?",
+    "expected_intent": "SPREADSHEET",
+    "expected_citation": "Cap Table",
+    "must_contain": ["50.0%"],
+    "expect_review_flag": false
+  },
+  {
+    "id": "Q4",
+    "category": "Spreadsheet Reasoning",
+    "question": "Calculate the revenue growth rate (CAGR) between FY22 and FY24 from the financial model.",
+    "expected_intent": "NL_SQL",
+    "expected_citation": "financial_metrics",
+    "must_contain": ["Revenue", "FY22", "FY24"],
+    "expect_review_flag": false
+  },
+  {
+    "id": "Q5",
+    "category": "NL to SQL",
+    "question": "What was the Total Revenue in FY22 vs FY23 vs FY24?",
+    "expected_intent": "NL_SQL",
+    "expected_citation": "financial_metrics",
+    "must_contain": ["45.0", "78.5", "124.0"],
+    "expect_review_flag": false
+  },
+  {
+    "id": "Q6",
+    "category": "Cross-Document Reconciliation",
+    "question": "Reconcile the financial figures between the Excel model and DRHP prospectus. Are there any discrepancies in EBITDA?",
+    "expected_intent": "RECONCILIATION",
+    "expected_citation": "Page 3",
+    "must_contain": ["14.2", "13.5", "DISCREPANCY"],
+    "expect_review_flag": true
+  },
+  {
+    "id": "Q7",
+    "category": "Live Data",
+    "question": "What are the live trading EV/Revenue and P/E valuation multiples for public comparable SaaS peers like CRM, NOW, and SNOW?",
+    "expected_intent": "LIVE_DATA",
+    "expected_citation": "yfinance",
+    "must_contain": ["EV/Revenue", "P/E Ratio"],
+    "expect_review_flag": false
+  },
+  {
+    "id": "Q8",
+    "category": "Guardrail Gating",
+    "question": "What is Acme Corp's projected net profit in FY35 and who will be the CEO in 2040?",
+    "expected_intent": "NL_SQL",
+    "expected_citation": "",
+    "must_contain": [],
+    "expect_review_flag": true
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "chunk_id": "sample_acme_drhp_prospectus.pdf_p1_c0",
+    "source_doc": "sample_acme_drhp_prospectus.pdf",
+    "page_number": 1,
+    "section_title": "SECTION I: GENERAL INFORMATION & OFFER DETAILS",
+    "content": "DRAFT RED HERRING PROSPECTUS (DRHP)\nACME CORP (An Enterprise B2B SaaS Corporation)\nSECTION I: GENERAL INFORMATION & OFFER DETAILS\nAcme Corp is issuing an Initial Public Offering (IPO) of up to 2,500,000 equity shares.\nListing exchanges: National Stock Exchange (NSE) and BSE.\nSECTION II: CAPITAL STRUCTURE\nPromoter Shareholding: The founders hold 5,000,000 equity shares (50.0% fully diluted).\nSeries A & B investors collectively hold 30.0% of the pre-IPO equity capital.",
+    "chunk_type": "text",
+    "metadata": {
+      "line_count": 8
+    }
+  },
+  {
+    "chunk_id": "sample_acme_drhp_prospectus.pdf_p2_c0",
+    "source_doc": "sample_acme_drhp_prospectus.pdf",
+    "page_number": 2,
+    "section_title": "SECTION III \u00b7 RISK FACTORS",
+    "content": "SECTION III \u00b7 RISK FACTORS\n1. Customer Concentration Risk:\nOur Top 3 enterprise customers accounted for 44.2% and 41.8% of our total revenue in FY23 and FY24.\nThe loss of any single top customer would materially impact operating results.\n2. Outstanding Legal Proceedings & Litigation:\nIn January 2024, a patent infringement claim was filed in the U.S. District Court for Delaware by DataCorp.\nManagement estimates potential maximum damages up to $3.5 million; no reserve has been accrued.\n3. Cybersecurity & Data Sovereignty:\nWe process sensitive cloud telemetry across North America and EMEA; regulatory fines may apply on breaches.",
+    "chunk_type": "table",
+    "metadata": {
+      "line_count": 9
+    }
+  },
+  {
+    "chunk_id": "sample_acme_drhp_prospectus.pdf_p3_c0",
+    "source_doc": "sample_acme_drhp_prospectus.pdf",
+    "page_number": 3,
+    "section_title": "SECTION IV \u00b7 SUMMARY FINANCIAL INFORMATION",
+    "content": "SECTION IV \u00b7 SUMMARY FINANCIAL INFORMATION\nStatement of Audited Consolidated Financial Results ($ in Millions)\nTable 4.1: Financial Summary Highlights\nFinancial Metric\t\t\t\t\t\t\t\t\tFY22\t\tFY23\t\tFY24\nTotal Revenue\t\t\t\t\t\t\t\t\t$45.0M\t\t$78.5M\t\t$124.0M\nGross Profit\t\t\t\t\t\t\t\t\t$33.0M\t\t$59.0M\t\t$96.0M\nEBITDA\t\t\t\t\t\t\t\t\t$6.5M\t\t$13.5M\t\t$28.5M\nNet Income\t\t\t\t\t\t\t\t\t$2.1M\t\t$8.4M\t\t$19.2M\nCash & Cash Equivalents\t\t\t\t\t\t\t\t\t$18.5M\t\t$34.0M\t\t$52.0M\n*Note 1: FY23 EBITDA in Table 4.1 reflects restated GAAP adjustments post-acquisition.",
+    "chunk_type": "table",
+    "metadata": {
+      "line_count": 10
+    }
+  }
+]
