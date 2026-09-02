@@ -6,19 +6,19 @@
 
 ## 🌟 Overview
 
-**DataToDeck** extends quantitative financial and data workflows into a unified agentic document intelligence system.
+**DataToDeck** is an enterprise-grade agentic financial document intelligence, auditing, and decision deck system built for investment bankers, private equity analysts, and institutional investors.
 
-It ingests multi-sheet financial models (`.xlsx`), regulatory prospectuses (`.pdf` / DRHP / 10-K), and raw datasets (`.csv`), reconciles conflicting figures across documents, performs layout-aware RAG with exact page citations, executes NL-to-SQL over normalized financial metrics, enriches analysis with live market comps & SEC EDGAR filings, gates unverified outputs behind a Critic/Guardrail evaluation layer, and generates 16:9 executive presentation decks (`.pptx`).
+It ingests multi-sheet financial models (`.xlsx`), regulatory prospectuses (`.pdf` / DRHP / 10-K), and tabular data (`.csv`), reconciles conflicting numbers across documents, performs layout-aware RAG with exact page citations, executes NL-to-SQL over normalized financial metrics, enriches analysis with live market comps & SEC EDGAR filings, gates unverified outputs behind an automated Critic/Guardrail evaluation layer, and generates 16:9 executive presentation decks (`.pptx`).
 
 ---
 
-## 🏗️ Architecture & Node Workflow
+## 🏗️ Architecture & Multi-Node Workflow
 
 ```mermaid
 flowchart TD
-    UserQuery["Analyst Query / Dataset / Filings"] --> Planner["Planner & Router Node<br/>(Intent Dispatch & Analysis Roadmap)"]
+    UserQuery["Analyst Query / Dataset / Filings"] --> Planner["Planner & Router Node<br/>(Intent Dispatch & Roadmap Plan)"]
 
-    subgraph LangGraph Multi-Agent Engine
+    subgraph LangGraph Multi-Agent Orchestration
         Planner -->|Factual Disclosures / Litigation| RAGNode["PDF / RAG Node<br/>(PyMuPDF + Exact Page Citations)"]
         Planner -->|Financial Metrics / Cap Table| SQLNode["SQL Analyst Node<br/>(DuckDB / SQLite NL-to-SQL)"]
         Planner -->|Cross-Document Audit| ReconcileNode["Reconciliation Node<br/>(Spreadsheet-to-PDF Variance & Discrepancy Matrix)"]
@@ -29,7 +29,7 @@ flowchart TD
 
         RAGNode & SQLNode & ReconcileNode & LiveNode & PresentationNode --> CriticNode["Critic & Guardrail Node<br/>(Source Traceability, RAGAS Scoring & Review Barrier)"]
 
-        CriticNode -->|Approved & High Confidence| ValidatedOutput["Validated Output / Executive Deck"]
+        CriticNode -->|Approved & High Confidence| ValidatedOutput["Validated Intelligence / Executive Deck"]
         CriticNode -->|Discrepancy / Out-of-Scope| ReviewOutput["⚠️ Flagged for Human Review + Discrepancy Alert"]
     end
 
@@ -45,13 +45,13 @@ flowchart TD
 
 ## 🛠️ Unified FastMCP Tool Layer (`mcp_servers/server.py`)
 
-All core functionalities are exposed as standardized Model Context Protocol (MCP) tools:
+All core functionalities are exposed as standardized Model Context Protocol (MCP) tools for Claude Desktop, Cursor, or MCP clients:
 
 | Category | FastMCP Tool | Description |
 | :--- | :--- | :--- |
 | **Data & SQL** | `inspect_dataset_schema(path)` | Inspects CSV, Parquet, or SQLite schema, row counts, and sample values |
 | | `execute_sql_query(query, path)` | Executes DuckDB / SQLite query on normalized metrics or raw data |
-| **Sandbox & Deck** | `execute_python_sandbox(code, path)` | Runs Python code and saves publication-ready figures |
+| **Sandbox & Deck** | `execute_python_sandbox(code, path)` | Runs Python code and saves publication-ready visual figures |
 | | `generate_pptx_deck(spec, path)` | Generates 16:9 PowerPoint presentation deck from JSON spec |
 | **PDF & RAG** | `parse_pdf_document(pdf_path)` | Ingests PDF filings with layout awareness (tables, headings, footnotes) |
 | | `retrieve_relevant_chunks(query, k)` | Retrieves top chunks with exact document and page number citations |
@@ -63,7 +63,7 @@ All core functionalities are exposed as standardized Model Context Protocol (MCP
 
 ---
 
-## 📂 Repository Structure
+## 📂 Repository Layout
 
 ```
 DataToDeck/
@@ -105,40 +105,76 @@ DataToDeck/
 
 ---
 
-## 🚀 Quickstart & Demo Commands
+## 🚀 Quickstart & Interactive Commands
 
 ### 1. Ingest Documents
+Ingest spreadsheet financial models and regulatory prospectuses into SQLite and the local Vector Store:
 ```bash
 ../.venv/bin/python3 main.py ingest data/sample_acme_ipo_model.xlsx data/sample_acme_drhp_prospectus.pdf
 ```
 
+---
+
 ### 2. Run Cross-Document Reconciliation Audit
+Cross-references metrics between the spreadsheet model and DRHP PDF filing:
 ```bash
 ../.venv/bin/python3 main.py reconcile
 ```
-*Detects that FY23 EBITDA in Excel (\$14.2M) exceeds DRHP (\$13.5M) by 5.19% due to acquisition adjustments.*
+*Output detects that FY23 EBITDA in Excel (\$14.2M) exceeds DRHP (\$13.5M) by 5.19% due to acquisition adjustments.*
 
-### 3. Query Scenarios with Exact Citations
+---
+
+### 3. Query Scenarios with Traceable Citations
+
+#### 🔍 Qualitative Risk Factors & Litigation (PDF RAG):
 ```bash
-# Qualitative Risk Factors & Litigation:
 ../.venv/bin/python3 main.py query "What pending litigation and customer concentration risks are disclosed in the DRHP?"
+```
 
-# NL-to-SQL over Normalized Financial Metrics:
+#### 📊 Cap Table Ownership & Dilution:
+```bash
+../.venv/bin/python3 main.py query "What is the fully diluted share count and Founder equity ownership percentage in the cap table?"
+```
+
+#### 🔢 NL-to-SQL over Normalized Financial Metrics:
+```bash
 ../.venv/bin/python3 main.py query "What was the Total Revenue in FY22 vs FY23 vs FY24?"
+```
 
-# Live Market Comps:
+#### 📈 Live Market Valuation Multiples:
+```bash
 ../.venv/bin/python3 main.py query "What are the live trading EV/Revenue and P/E valuation multiples for CRM, NOW, and SNOW?"
+```
 
-# SEC EDGAR Public Filings:
+#### 📋 Public SEC EDGAR Filings:
+```bash
 ../.venv/bin/python3 main.py query "Fetch recent SEC EDGAR 10-K filings for AAPL"
 ```
+
+#### 🛡️ Guardrail Barrier on Unanswerable / Future Speculation Queries:
+```bash
+../.venv/bin/python3 main.py query "What will Acme Corp's net income be in 2045?"
+```
+*Output gates the out-of-scope question with a `⚠️ GUARDRAIL ALERT — FLAGGED FOR HUMAN REVIEW` banner.*
+
+---
 
 ### 4. Run Automated Evaluation Benchmark (100% Passing)
 ```bash
 PYTHONPATH=. ../.venv/bin/python3 run_eval.py
 ```
 
+---
+
 ### 5. Run Pytest Test Suite (12 / 12 Passing)
 ```bash
 PYTHONPATH=. ../.venv/bin/python3 -m pytest tests/ -v
 ```
+
+---
+
+### 6. Launch FastAPI REST Server
+```bash
+../.venv/bin/python3 run_server.py
+```
+*Interactive Swagger API documentation available at `http://localhost:8000/docs`.*
