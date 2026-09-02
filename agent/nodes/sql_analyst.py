@@ -48,7 +48,7 @@ Schema:
 
 Requirements:
 1. Select metric_name, fiscal_period, metric_value, formatted_value, source_doc, location_ref.
-2. Filter appropriately with LIKE or IN clauses.
+2. Filter by entity and metric_name using LIKE (e.g. entity LIKE '%Snowflake%' AND metric_name LIKE '%Gross Profit%').
 3. ORDER BY fiscal_period ASC.
 
 Respond ONLY with the SQL query inside a ```sql code block.

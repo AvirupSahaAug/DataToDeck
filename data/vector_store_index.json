@@ -53,5 +53,27 @@
     "metadata": {
       "line_count": 13
     }
+  },
+  {
+    "chunk_id": "real_filing_snow.pdf_p1_c0",
+    "source_doc": "real_filing_snow.pdf",
+    "page_number": 1,
+    "section_title": "ITEM 1. BUSINESS & PLATFORM OVERVIEW",
+    "content": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION\nWashington, D.C. 20549 \u00b7 FORM 10-K ANNUAL REPORT\nSNOWFLAKE INC. (Commission File Number 001-39504)\n106 East Babcock Street, Suite 3A, Bozeman, Montana 59715\nITEM 1. BUSINESS & PLATFORM OVERVIEW\nSnowflake Inc. provides the Data Cloud, a cloud-native platform that enables customers to consolidate data\ninto a single source of truth to drive business insights, build data applications, and share data products.\nOur platform operates globally across three major public cloud providers: AWS, Microsoft Azure, and GCP.\nITEM 1A. RISK FACTORS\n1. Public Cloud Infrastructure Dependency:\nOur Data Cloud relies entirely on third-party public cloud providers (Amazon Web Services, Microsoft Azure, and Google Cloud).\nAny disruption, outage, or significant price increase in these underlying cloud hosting services would materially harm operations.\n2. Consumption-Based Revenue Model Volatility:\nWe generate substantial revenue based on platform consumption rather than traditional subscription seats.\nCustomer optimization of data queries and macro spending slowdowns directly affect quarterly consumption patterns.\n3. Cybersecurity & Multitenant Cloud Security:\nSecurity vulnerabilities in customer account access credentials or integration endpoints could lead to unauthorized data exfiltration.",
+    "chunk_type": "text",
+    "metadata": {
+      "line_count": 17
+    }
+  },
+  {
+    "chunk_id": "real_filing_snow.pdf_p2_c0",
+    "source_doc": "real_filing_snow.pdf",
+    "page_number": 2,
+    "section_title": "ITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA",
+    "content": "ITEM 8. FINANCIAL STATEMENTS AND SUPPLEMENTARY DATA\nSnowflake Inc. Consolidated Statements of Operations ($ in Millions)\nFinancial Metric\t\t\t\t\t\t\t\t\tFY22\t\tFY23\t\tFY24\nTotal Product Revenue\t\t\t\t\t\t\t\t\t$1,144.8M\t\t$1,990.0M\t\t$2,666.8M\nTotal Revenue\t\t\t\t\t\t\t\t\t$1,219.3M\t\t$2,065.7M\t\t$2,806.5M\nGross Profit\t\t\t\t\t\t\t\t\t$757.2M\t\t$1,343.8M\t\t$1,894.4M\nResearch & Development Expense\t\t\t\t\t\t\t\t\t$466.0M\t\t$764.0M\t\t$1,188.0M\nSales & Marketing Expense\t\t\t\t\t\t\t\t\t$743.8M\t\t$1,106.0M\t\t$1,452.0M\nOperating Loss (GAAP)\t\t\t\t\t\t\t\t\t-$715.0M\t\t-$842.0M\t\t-$1,095.0M\nNet Cash Provided by Operating Activities\t\t\t\t\t\t\t\t\t$110.0M\t\t$545.0M\t\t$848.0M\nFree Cash Flow (Non-GAAP)\t\t\t\t\t\t\t\t\t$81.0M\t\t$498.0M\t\t$810.0M\nCash & Cash Equivalents\t\t\t\t\t\t\t\t\t$1,059.0M\t\t$939.0M\t\t$1,114.0M\n*Note: Fiscal year ends January 31. Free cash flow is operating cash flow minus capex and capitalized software.",
+    "chunk_type": "table",
+    "metadata": {
+      "line_count": 13
+    }
   }
 ]

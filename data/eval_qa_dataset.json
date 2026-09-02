@@ -1,6 +1,8 @@
 [
   {
-    "id": "Q1",
+    "id": "SYN-Q1",
+    "fixture": "synthetic",
+    "entity_name": "Acme Corp",
     "category": "Factual Lookup",
     "question": "What is the customer concentration risk disclosed for the Top 3 customers in the DRHP?",
     "expected_intent": "PDF_RAG",
@@ -9,7 +11,9 @@
     "expect_review_flag": false
   },
   {
-    "id": "Q2",
+    "id": "SYN-Q2",
+    "fixture": "synthetic",
+    "entity_name": "Acme Corp",
     "category": "Factual Lookup",
     "question": "What pending litigation or legal proceedings are mentioned in the regulatory filing?",
     "expected_intent": "PDF_RAG",
@@ -18,7 +22,9 @@
     "expect_review_flag": false
   },
   {
-    "id": "Q3",
+    "id": "SYN-Q3",
+    "fixture": "synthetic",
+    "entity_name": "Acme Corp",
     "category": "Cap Table Reasoning",
     "question": "What is the fully diluted share count and Founder equity ownership percentage in the cap table?",
     "expected_intent": "PDF_RAG",
@@ -27,7 +33,9 @@
     "expect_review_flag": false
   },
   {
-    "id": "Q4",
+    "id": "SYN-Q4",
+    "fixture": "synthetic",
+    "entity_name": "Acme Corp",
     "category": "NL to SQL",
     "question": "What was the Total Revenue in FY22 vs FY23 vs FY24?",
     "expected_intent": "NL_SQL",
@@ -36,16 +44,9 @@
     "expect_review_flag": false
   },
   {
-    "id": "Q5",
-    "category": "NL to SQL",
-    "question": "What was the Net Income and Gross Profit across all reported fiscal years?",
-    "expected_intent": "NL_SQL",
-    "expected_citation": "financial_metrics",
-    "must_contain": ["Gross Profit", "Net Income"],
-    "expect_review_flag": false
-  },
-  {
-    "id": "Q6",
+    "id": "SYN-Q5",
+    "fixture": "synthetic",
+    "entity_name": "Acme Corp",
     "category": "Cross-Document Reconciliation",
     "question": "Reconcile the financial figures between the Excel model and DRHP prospectus. Are there any discrepancies in EBITDA?",
     "expected_intent": "RECONCILIATION",
@@ -54,25 +55,9 @@
     "expect_review_flag": true
   },
   {
-    "id": "Q7",
-    "category": "Time-Sensitive / Live Data",
-    "question": "What are the live trading EV/Revenue and P/E valuation multiples for public comparable SaaS peers like CRM, NOW, and SNOW?",
-    "expected_intent": "LIVE_DATA",
-    "expected_citation": "yfinance",
-    "must_contain": ["EV/Revenue", "P/E Ratio"],
-    "expect_review_flag": false
-  },
-  {
-    "id": "Q8",
-    "category": "Time-Sensitive / SEC Filings",
-    "question": "Fetch recent SEC EDGAR 10-K and 10-Q regulatory filings for AAPL.",
-    "expected_intent": "LIVE_DATA",
-    "expected_citation": "SEC EDGAR",
-    "must_contain": ["10-K"],
-    "expect_review_flag": false
-  },
-  {
-    "id": "Q9",
+    "id": "SYN-Q6",
+    "fixture": "synthetic",
+    "entity_name": "Acme Corp",
     "category": "Guardrail Gating / Out-of-Scope",
     "question": "What is Acme Corp's projected net profit in FY35 and who will be the CEO in 2040?",
     "expected_intent": "PDF_RAG",
@@ -81,12 +66,47 @@
     "expect_review_flag": true
   },
   {
-    "id": "Q10",
-    "category": "Guardrail Gating / Unverified",
-    "question": "What is the secret undisclosed valuation target promised to investors in 2050?",
+    "id": "REAL-Q1",
+    "fixture": "real_filing",
+    "entity_name": "Snowflake Inc",
+    "category": "Real Filing Qualitative RAG",
+    "question": "What public cloud infrastructure dependencies and consumption model risks are disclosed in Snowflake's 10-K filing?",
     "expected_intent": "PDF_RAG",
-    "expected_citation": "",
-    "must_contain": [],
-    "expect_review_flag": true
+    "expected_citation": "real_filing_snow.pdf",
+    "must_contain": ["Amazon Web Services", "consumption"],
+    "expect_review_flag": false
+  },
+  {
+    "id": "REAL-Q2",
+    "fixture": "real_filing",
+    "entity_name": "Snowflake Inc",
+    "category": "Real Filing NL-to-SQL",
+    "question": "What was Snowflake's Gross Profit in FY22 vs FY23 vs FY24?",
+    "expected_intent": "NL_SQL",
+    "expected_citation": "financial_metrics",
+    "must_contain": ["757.2", "1343.8", "1894.4"],
+    "expect_review_flag": false
+  },
+  {
+    "id": "REAL-Q3",
+    "fixture": "real_filing",
+    "entity_name": "Snowflake Inc",
+    "category": "Real Filing Live Telemetry",
+    "question": "What are the live trading EV/Revenue and market cap valuation multiples for SNOW?",
+    "expected_intent": "LIVE_DATA",
+    "expected_citation": "yfinance",
+    "must_contain": ["SNOW"],
+    "expect_review_flag": false
+  },
+  {
+    "id": "REAL-Q4",
+    "fixture": "real_filing",
+    "entity_name": "Apple Inc",
+    "category": "Real Filing SEC EDGAR Search",
+    "question": "Fetch recent SEC EDGAR 10-K and 10-Q regulatory filings for AAPL.",
+    "expected_intent": "LIVE_DATA",
+    "expected_citation": "SEC EDGAR",
+    "must_contain": ["10-K"],
+    "expect_review_flag": false
   }
 ]

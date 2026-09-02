@@ -46,7 +46,7 @@ User Question: "{query}"
 
 Requirements:
 1. Write ONLY a valid SQLite SELECT query.
-2. Filter by metric_name using LIKE or exact match (e.g. `metric_name LIKE '%Revenue%'`).
+2. Filter by metric_name and entity using LIKE (e.g. entity LIKE '%Snowflake%') (e.g. `metric_name LIKE '%Revenue%'`).
 3. Always include `metric_name`, `fiscal_period`, `metric_value`, `formatted_value`, `source_doc`, and `location_ref` in SELECT for auditability.
 4. ORDER BY fiscal_period ASC.
 
