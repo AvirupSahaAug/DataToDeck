@@ -1,5 +1,5 @@
 """
-Router Node for IPO Copilot
+Router Node for DataToDeck
 Classifies incoming analyst queries and routes to the appropriate specialized node.
 """
 
@@ -18,7 +18,7 @@ def router_node(state: AgentState) -> Dict[str, Any]:
     # Fast heuristic routing rules
     if any(k in q_lower for k in ["reconcile", "reconciliation", "mismatch", "discrepancy", "compare excel and pdf", "spreadsheet vs pdf"]):
         intent = "RECONCILIATION"
-    elif any(k in q_lower for k in ["live", "market cap", "peer", "comps", "valuation multiple", "ev/sales", "p/e multiple", "stock price", "news", "trading at", "competitors"]):
+    elif any(k in q_lower for k in ["live", "market cap", "peer", "comps", "valuation multiple", "ev/sales", "p/e multiple", "stock price", "news", "trading at", "competitors", "sec", "edgar", "10-k", "10-q", "8-k"]):
         intent = "LIVE_DATA"
     elif any(k in q_lower for k in ["cap table", "shares", "diluted", "ownership %", "series a", "series b", "series c", "esop pool", "post-money", "pre-money", "option pool"]):
         intent = "SPREADSHEET"
@@ -30,9 +30,9 @@ def router_node(state: AgentState) -> Dict[str, Any]:
         # LLM classification fallback
         llm = get_llm()
         prompt = f"""
-Classify the following IPO analyst query into EXACTLY ONE category:
+Classify the following query into EXACTLY ONE category:
 - 'RECONCILIATION': Cross-referencing/comparing spreadsheet vs regulatory PDF filing.
-- 'LIVE_DATA': Current stock market data, peer valuation multiples (EV/EBITDA, P/E), or recent news.
+- 'LIVE_DATA': Current stock market data, SEC filings, peer valuation multiples (EV/EBITDA, P/E), or recent news.
 - 'SPREADSHEET': Cap table, shareholder ownership %, diluted shares, or complex model calculations.
 - 'NL_SQL': Specific quantitative financial metrics over fiscal periods (Revenue, Net Income, Gross Margin).
 - 'PDF_RAG': Qualitative regulatory disclosures, risk factors, litigation, business model, or management.
@@ -46,7 +46,7 @@ Respond with ONLY the single category name.
             text = extract_llm_text(resp).strip().upper()
             if "RECONCIL" in text:
                 intent = "RECONCILIATION"
-            elif "LIVE" in text:
+            elif "LIVE" in text or "SEC" in text:
                 intent = "LIVE_DATA"
             elif "SPREADSHEET" in text or "CAP" in text:
                 intent = "SPREADSHEET"
